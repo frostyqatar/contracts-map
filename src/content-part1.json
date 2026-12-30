@@ -1,0 +1,298 @@
+{
+  "0": {
+    "d": "The law and practice of legally binding agreements: how contracts are formed, interpreted and performed, what happens when someone breaches them, and how remedies and excuses work.",
+    "e": "When Aisha orders 300 printed menus from a Kampala printer, the whole of contract law governs the order, delivery, payment and any later dispute."
+  },
+  "1": {
+    "d": "The groundwork of contract law: what counts as a contract, where its rules come from, the limits on private bargaining, and how contracts are classified, run and staffed.",
+    "e": "Priya's 8-week introductory course covers contract foundations, moving from what makes a binding agreement to who the parties are and how a contract ends."
+  },
+  "2": {
+    "d": "The core idea of an enforceable agreement: how a promise between parties becomes legally binding, what obligations it creates, and when an arrangement fails to count as valid.",
+    "e": "Leila and Ben shake hands on a deal for 12 handmade tables at a market in Utrecht, and the question is what makes such an agreement legally binding."
+  },
+  "3": {
+    "d": "A legally enforceable agreement between two or more parties that creates rights and obligations which a court can uphold and enforce.",
+    "e": "Northwind Supplies agrees in writing to deliver 400 cafe chairs to Harbour Cafe in Bristol by 15 March for 18,000 pounds, and both sides are bound."
+  },
+  "4": {
+    "d": "The body of legal rules that determines how contracts are formed, interpreted, performed, enforced and undone, covering remedies, excuses and the limits of private agreements.",
+    "e": "After Kofi's supplier delivers 30 faulty water pumps, contract law tells him whether he may reject the goods, claim a refund or sue for his losses."
+  },
+  "5": {
+    "d": "A meeting of minds in which two or more parties consent to the same terms, usually shown by an offer being accepted without material change.",
+    "e": "Marta offers to rent her studio in Ghent to Tomas for 900 euros a month from June, and he replies 'agreed', so their minds meet on identical terms."
+  },
+  "6": {
+    "d": "A statement by one person that they will do or refrain from doing something in the future, which becomes legally binding when the law recognises it as a duty.",
+    "e": "Dara tells his neighbour Ellen in Galway that he will repair her garden fence before 1 May for 150 pounds, which is a promise to act."
+  },
+  "7": {
+    "d": "An arrangement that a court or tribunal will recognise and enforce, so a party who fails to honour its terms can be compelled to perform or pay compensation.",
+    "e": "Reza signs a 2,000-dinar purchase order for roofing tiles with a merchant in Amman, and because the deal is legally binding he cannot simply walk away."
+  },
+  "8": {
+    "d": "A contract in which each side makes a promise to the other, so both are bound to perform and each is both a promisor and a promisee.",
+    "e": "Sofia agrees to sell her bakery van to Leon for 6,500 pounds, and he agrees to pay; each has promised the other something, so both are bound."
+  },
+  "9": {
+    "d": "A contract where only one party makes a promise and the other accepts by doing the requested act, without promising anything in return.",
+    "e": "Lara offers a 100-pound reward to anyone who finds her lost dog in Leeds; Sam finds it at noon, and his act completes the contract, so Lara must pay."
+  },
+  "10": {
+    "d": "The legal duty a party owes under a contract to perform its terms, which the other side can enforce in court and which cannot simply be ignored.",
+    "e": "Under its deal with Dalton Bakery, flour must arrive every Tuesday by 7 am; that duty to deliver is a contractual obligation binding the mill in Bolton."
+  },
+  "11": {
+    "d": "An agreement that satisfies every legal requirement for formation, so it fully binds the parties and can be enforced in court against them.",
+    "e": "Elena, aged 24, signs a lease for a flat in Porto at 750 euros a month; offer, acceptance, intention and capacity are all present, so it is a valid contract."
+  },
+  "12": {
+    "d": "An agreement that never becomes a contract because it lacks an essential requirement from the start, so it creates no enforceable rights or duties.",
+    "e": "In Split, Luka agrees to sell Ana 50 kilos of fish 'at a fair price' with no figure set, and because the term is too uncertain the agreement is void."
+  },
+  "13": {
+    "d": "The legal bond created between parties once their agreement takes effect, giving each side enforceable claims and duties towards the others over its duration.",
+    "e": "Once Meridian Builders accepts the council's terms for a 6-month road repair in York, a contractual relationship begins and each side owes the other duties until the job finishes."
+  },
+  "14": {
+    "d": "A common-law duty imposed by a court outside any agreement, requiring someone who has knowingly accepted a benefit to pay for it so nobody is unjustly enriched.",
+    "e": "Tariq pays 4,000 pounds to rebuild Mr Okafor's garden wall at his request, but no contract was ever signed, so the court may order repayment on a quasi-contract basis."
+  },
+  "15": {
+    "d": "The places contract rules come from, including common law, legislation, international conventions, commercial custom and non-binding guides, and how legal systems differ around the world.",
+    "e": "To advise a client selling machinery in 3 countries, Kwame compares English case law, French civil code rules and the Vienna sales convention before drafting."
+  },
+  "16": {
+    "d": "In contract law, the body of rules developed by judges in England and later common-law countries through decided cases, as distinct from rules made by statute.",
+    "e": "When two judges in Manchester disagreed over a 1998 shipping dispute, the earlier decided case prevailed, because common law is built from court rulings rather than statutes."
+  },
+  "17": {
+    "d": "A legal tradition rooted in Roman law, widespread in continental Europe and beyond, where contracts are governed mainly by comprehensive written codes rather than judge-made precedent.",
+    "e": "In France and Germany, Marie's 5,000-euro building contract is governed by written civil codes whose general articles on contract fill in the gaps she left."
+  },
+  "18": {
+    "d": "Rules made by a legislature or parliament, written in Acts and regulations, which can supplement contract doctrines and override them wherever they set mandatory requirements.",
+    "e": "When lawmakers in Victoria passed a 2019 law limiting florist booking fees, Amara's flower shop had to rewrite its standard contract terms to comply."
+  },
+  "19": {
+    "d": "The doctrine, central to common-law systems, that a court must follow the legal reasoning of higher courts in similar later cases, giving predictability to contract rules.",
+    "e": "Once the Appeal Court in Riverdale ruled that exclusion clauses need clear wording, Judge Perrin applied that precedent to a 2021 dispute between two freight firms."
+  },
+  "20": {
+    "d": "A model code of commercial law drafted in the United States and adopted with variations by individual states, governing sales of goods, negotiable instruments and related transactions.",
+    "e": "Because Delaware has adopted the Uniform Commercial Code, a delivery of 200 tonnes of grain to Petra's mill there follows the code's sale-of-goods rules."
+  },
+  "21": {
+    "d": "The United Nations Convention on Contracts for the International Sale of Goods, a treaty giving uniform rules for cross-border business sales that applies unless the parties exclude it.",
+    "e": "When a seller in Turku ships 5 pallets of timber to a buyer in Osaka, the sales convention governs the deal because both Finland and Japan have adopted it."
+  },
+  "22": {
+    "d": "A non-binding set of model rules drafted by the International Institute for the Unification of Private Law to guide international commercial contracts and help interpret them.",
+    "e": "Two engineering firms in Oslo and Dubai write that the UNIDROIT Principles apply to their 2019 joint venture, so non-binding rules guide how the deal is read."
+  },
+  "23": {
+    "d": "The body of commercial custom and practice used by merchants across borders, drawn from trade usages and arbitral awards, often applied instead of any single national law.",
+    "e": "In a 2018 arbitration over a shipment of coffee from Santos to Rotterdam, the tribunal applied lex mercatoria and trade custom rather than Brazilian or Dutch law."
+  },
+  "24": {
+    "d": "Rules that arise from the long-standing practices of a community or trade and are recognised as binding, so they can fill gaps in agreements where usage is proven.",
+    "e": "In Ghana's port of Tema, cocoa traders have long borne unloading costs, and a 2019 dispute was decided on that customary law because the contract did not say who pays."
+  },
+  "25": {
+    "d": "Non-binding principles, model rules, codes of conduct and guidelines that influence how contracts are drafted and interpreted without being enforceable by themselves.",
+    "e": "A logistics company in Nairobi follows a 2020 industry code on haulage payments when drafting client contracts, even though no court would enforce the code itself."
+  },
+  "26": {
+    "d": "The principle that people may choose their own bargains, and the legal constraints that override it, including good faith, mandatory rules, consumer protection and public policy.",
+    "e": "Elif drafts her own delivery terms for her Istanbul spice business, but 3 consumer rules on cooling-off periods still override anything she writes."
+  },
+  "27": {
+    "d": "The principle that parties are free to decide whether to deal, with whom, and on whatever terms they choose, subject to the mandatory limits the law imposes.",
+    "e": "When two clothing wholesalers in Dhaka chose to sell 50 bales at 12,000 dollars with payment on 90-day terms, freedom of contract let them set those terms themselves."
+  },
+  "28": {
+    "d": "The principle that valid agreements must be honoured on their own terms and should be upheld by courts, so a bad bargain alone is not a reason to escape it.",
+    "e": "After metal prices doubled, Tomas tried to abandon his 2020 deal to sell frames at 400 euros each, but the court upheld the sanctity of contract and made him deliver."
+  },
+  "29": {
+    "d": "A Latin maxim meaning agreements are to be kept: the principle, shared by most legal systems and international law, that binding promises must be performed as agreed.",
+    "e": "When a textile supplier in Da Nang wanted to reprice a 2022 order after cotton costs rose, the tribunal cited pacta sunt servanda and ordered delivery at the original price."
+  },
+  "30": {
+    "d": "A standard of honest and fair conduct in negotiating and performing contracts, whose strength varies by system: explicit in civil law, narrower and more cautious in common law.",
+    "e": "In Munich, a landlord who negotiated a 5-year lease knowing the heating was faulty had to disclose it under the civil-law duty of good faith."
+  },
+  "31": {
+    "d": "An obligation to act honestly, reasonably and without sharp practice towards a counterparty, recognised in some systems such as Canadian and Australian law and in many consumer statutes.",
+    "e": "In Toronto, a franchisor that suddenly withheld stock to force a 22,000-dollar renewal payment was found to breach its duty of fair dealing with its franchisee."
+  },
+  "32": {
+    "d": "Legal rules that parties cannot contract out of or vary by agreement, which automatically override contrary contract terms to protect consumers, workers, tenants and other weaker parties.",
+    "e": "Yusuf's car repair shop in Leicester wrote a clause refusing all refunds, but the 14-day consumer cancellation right is a mandatory rule that overrode his clause."
+  },
+  "33": {
+    "d": "Laws designed to shield people buying goods or services for personal use, by requiring clear information, banning unfair terms and giving cancellation and refund rights.",
+    "e": "When Ines bought a 900-euro laptop online in Lisbon, consumer protection law let her cancel the order within 14 days and return it for a full refund."
+  },
+  "34": {
+    "d": "The principle that courts will refuse to enforce contract terms that harm fundamental social values such as public safety, justice or family life, even when the parties freely agreed.",
+    "e": "A contract paying Mr Sloane 5,000 pounds to keep quiet about a factory fire was struck down on public policy grounds because it hid a risk to workers."
+  },
+  "35": {
+    "d": "The idea that contract outcomes should be fair as well as freely chosen, allowing courts to remedy gross unfairness, exploitation of weakness or heavily one-sided terms.",
+    "e": "A court set aside a 3-year labour contract paying 2 dollars an hour to a migrant worker with poor English, treating the terms as contrary to contractual justice."
+  },
+  "36": {
+    "d": "The ways lawyers sort contracts into types, by how they are formed, whether they are formal or simple, their validity, and whether performance is complete or still due.",
+    "e": "Before advising a client, Kwesi labels a deal as written, executory and bilateral, so he knows exactly which rules apply to the 3-year arrangement."
+  },
+  "37": {
+    "d": "A contract whose terms are stated openly, in words spoken or written, rather than being left to be inferred from the parties' conduct or circumstances.",
+    "e": "Ilse and Johan sign a 1-page agreement stating that he will paint her house in Ghent for 3,000 euros by 20 July, with every term spelled out in words."
+  },
+  "38": {
+    "d": "A contract whose terms are not spoken or written out, but inferred by courts from the parties' conduct and circumstances showing they intended an agreement.",
+    "e": "Deepak leaves his watch at a repair stall in Mumbai and collects it after paying; no words were exchanged, yet an implied contract requires careful repair."
+  },
+  "39": {
+    "d": "An agreement made entirely by spoken words or conduct, with nothing put in writing, legally valid in principle but often harder to prove in court.",
+    "e": "In Accra, Ama agrees by word of mouth to sell 25 baskets of tomatoes to Kofi on Friday for 300 cedis, and the oral contract still binds them."
+  },
+  "40": {
+    "d": "An agreement recorded in a document or electronic message, whose terms can be read, saved and checked later, making proof of what was agreed much easier.",
+    "e": "Sunita emails a 2-page contract to a supplier in Surat setting a price of 4,000 rupees per roll and delivery on 3 June; the written contract settles any later argument."
+  },
+  "41": {
+    "d": "A contract valid only when made in a special form or method, such as a deed, notarised document or registered instrument, as opposed to an informal simple contract.",
+    "e": "Moss signs and registers a 2021 deed transferring his Kent orchard to his daughter, the special formality needed to make the gift enforceable without payment."
+  },
+  "42": {
+    "d": "A common-law contract that is not a deed, valid without special formalities but requiring consideration and a claim brought within the limitation period to be enforced.",
+    "e": "Callum borrows 500 pounds from his neighbour Meera on a handshake and promises to repay in 30 days, a simple contract valid without any witnesses or formal document."
+  },
+  "43": {
+    "d": "A formal written instrument, signed, witnessed and delivered as a deed, that is binding without consideration in common-law systems, often used for land transfers and guarantees.",
+    "e": "To guarantee her brother's 20,000-pound bank loan in Leeds, Shalini signs a deed witnessed by a neighbour, so her promise binds even though she receives nothing in return."
+  },
+  "44": {
+    "d": "A purported contract that the law treats as having no legal effect from the start, unlike a voidable contract, which remains valid until one side cancels it.",
+    "e": "A 2019 contract between two firms in Doha to resell 700 imported air conditioners became a void contract once a new import ban made delivery illegal."
+  },
+  "45": {
+    "d": "A contract that remains valid and binding unless one affected party chooses to set it aside, as where consent was obtained by duress, fraud or misrepresentation.",
+    "e": "A buyer in Lyon who signed a 12,000-euro car deal after the seller lied about the mileage has a voidable contract and can cancel it or affirm it."
+  },
+  "46": {
+    "d": "A contract that exists and is valid in substance but cannot be enforced in court, usually because some required legal formality is missing or the time limit has expired.",
+    "e": "Gary orally promises a supplier in Cork that he will pay his brother's 9,000-euro trade debt if needed, but because that guarantee was not in writing the contract is unenforceable."
+  },
+  "47": {
+    "d": "An agreement whose object or performance breaks the law or public policy, which courts refuse to enforce and may leave the parties to suffer the consequences.",
+    "e": "Two traders in Nairobi agree to smuggle 50 laptops across a border for 3,000 dollars, and because the deal is an illegal contract neither can sue for his share."
+  },
+  "48": {
+    "d": "A contract whose obligations have been fully performed by both sides, so nothing further remains to be done under it except remedies for any earlier breach.",
+    "e": "By 30 October, Selina had fitted all 6 heating units and the hotel in Split had paid 12,000 euros in full, so the contract was executed."
+  },
+  "49": {
+    "d": "A contract in which one or both parties have not yet finished performing their promises, so the remaining obligations are still outstanding and must be carried out.",
+    "e": "When Raj signs a 12-month lease in Leicester starting in January, he has not paid yet and the landlord has not handed over the keys, so the contract is executory."
+  },
+  "50": {
+    "d": "A contract where performance depends on an uncertain future event, so the value one side receives may turn out far above or below what they bargained for.",
+    "e": "Palma pays 400 euros for a life insurance policy; whether the insurer ever pays out 50,000 euros depends on when she dies, making it an aleatory contract."
+  },
+  "51": {
+    "d": "A standard-form contract drafted by one party and offered to the other on a take-it-or-leave-it basis, usually by a business with far greater bargaining power.",
+    "e": "When Layla in Calgary joins a gym for 39 dollars a month, the standard membership terms she cannot negotiate are an adhesion contract drafted entirely by the gym."
+  },
+  "52": {
+    "d": "The stages a contract passes through from first negotiation to final close-out, including drafting, signing, performing, changing, renewing or terminating, and recording the outcome.",
+    "e": "Kestrel Group's 2021 supply deal with a local council moved through 6 lifecycle stages, from initial letters to closing the file after final payment."
+  },
+  "53": {
+    "d": "The stage before signing when parties exchange proposals and bargain towards terms, during which most legal systems impose at least a duty not to mislead.",
+    "e": "For 6 weeks, two property firms in Vancouver exchanged drafts over a 2.4-million-dollar office lease before either was ready to sign anything."
+  },
+  "54": {
+    "d": "A document outlining the main terms parties hope to agree on, usually non-binding, though it can become binding if its wording shows binding intent or covers negotiation terms.",
+    "e": "After 2 meetings, a brewery in Munich sends a letter of intent to a barley grower stating the planned 90,000-euro purchase, expressly marked non-binding."
+  },
+  "55": {
+    "d": "A written record of a shared understanding between parties, often organisations or governments, usually indicating cooperation rather than a legally enforceable contract unless its wording says otherwise.",
+    "e": "A university in Kuala Lumpur and a hospital group sign a memorandum of understanding in June to run 3 joint training courses, setting out cooperation without creating enforceable promises."
+  },
+  "56": {
+    "d": "A summary of the key commercial terms a deal is expected to contain, typically non-binding and used as a basis for later full drafts, though some clauses may bind.",
+    "e": "A fintech startup in Lagos and its investor sign a 4-page term sheet covering a 500,000-dollar investment, agreed to be non-binding subject to due diligence and contract."
+  },
+  "57": {
+    "d": "The act of signing, sealing or delivering a contract so it becomes legally effective, including completing any conditions and authority checks that precede signature.",
+    "e": "On 12 May, both directors in Dublin signed the final agreement and exchanged counterparts, so contract execution completed and the supply deal started that day."
+  },
+  "58": {
+    "d": "Carrying out the duties promised in a contract exactly as agreed and on time, which discharges both parties' obligations when done fully and properly.",
+    "e": "Acme Printing delivers 2,000 brochures to a charity in Cork on 4 March, matching the agreed colours and deadline, so its contract performance is complete."
+  },
+  "59": {
+    "d": "The ongoing work of tracking, supervising and administering signed contracts, so obligations are met, deadlines are not missed, risks are controlled and value is delivered.",
+    "e": "Nadia's team in Toronto tracks 140 active supplier contracts in a shared system, logging renewal dates and sending reminders 60 days before each expiry."
+  },
+  "60": {
+    "d": "A formal change to a contract's terms agreed by the parties, which must itself meet the requirements for a valid contract and follow any variation clause.",
+    "e": "In June, Tessa's bakery in Bath and its flour mill sign an amendment doubling the weekly order from 40 to 80 sacks and cutting the price by 5 percent."
+  },
+  "61": {
+    "d": "The continuation of a contract beyond its original term, either by the parties signing again or through an automatic renewal clause triggered when neither side objects.",
+    "e": "Quinn's software licence in Auckland had a 12-month term with auto-renewal, so the subscription continued for another year at 6,000 dollars when nobody objected."
+  },
+  "62": {
+    "d": "The ending of a contract before or at the end of its term, by agreement, expiry, breach or a right to cancel written into the contract or given by law.",
+    "e": "Because Dawson Logistics missed 3 deliveries in a row, Castle Foods in Dundee invoked its termination right and ended the 2-year haulage contract early."
+  },
+  "63": {
+    "d": "The final stage of a contract when obligations are complete and the record is closed, confirming that payments, deliverables and release of claims are all settled.",
+    "e": "After the final invoice of 8,400 pounds was cleared in March, Fiona's team in Aberdeen archived the file and issued a close-out certificate ending the contract."
+  },
+  "64": {
+    "d": "The people and organisations involved in a contract and the roles they play, from the parties who are legally bound to those supporting the deal day to day.",
+    "e": "Every signed deal involves 4 kinds of role: the parties making promises, the persons receiving them, and the administrator managing the file on the ground."
+  },
+  "65": {
+    "d": "A person, company or other legal entity that enters into a contract and is bound by its terms, usually the only side able to enforce it.",
+    "e": "In a lease signed by Zara and Westgate Properties in Derby, both Zara and Westgate are parties; her brother, who lives there, is not."
+  },
+  "66": {
+    "d": "The party who makes a promise in a contract and thereby takes on a legal obligation to the other side, whose failure to perform may be a breach.",
+    "e": "Karan promises in writing to deliver 18 crates of oranges to a market stall in Karachi by Friday, making Karan the promisor for that delivery obligation."
+  },
+  "67": {
+    "d": "The party to whom a promise is made and who is entitled to have it performed, whether or not that party has given anything in return.",
+    "e": "When Brightline Solar promises a school in Cork to install 40 panels by 1 June, the school is the promisee who may require installation."
+  },
+  "68": {
+    "d": "The party who makes an offer proposing contract terms, which the other side may accept, reject or change; the offeror must be ready to be bound if accepted.",
+    "e": "Hana, selling her food truck in Bergen, texts Mateo an offer of 22,000 euros with acceptance due by Friday, making her the offeror."
+  },
+  "69": {
+    "d": "The party to whom an offer is addressed and who has the power to accept it, creating a contract, or reject, negotiate or let it lapse.",
+    "e": "Mateo, who received Hana's 22,000-euro offer for the food truck, is the offeree; his reply 'accepted, but service the engine first' counts as a counter-offer."
+  },
+  "70": {
+    "d": "Someone who is not a party to a contract but is affected by it or benefits from it; in common-law systems, they generally cannot enforce it without a statutory exception.",
+    "e": "Rosa pays a courier in Lima to deliver medicine to her sister, who is a third party to the delivery contract and cannot normally enforce its terms."
+  },
+  "71": {
+    "d": "An organisation recognised by law as having its own legal personality, able to make contracts, own property, owe debts and be sued in its own name.",
+    "e": "When Horizon Logistics Ltd signs a 5-year warehouse lease in Leeds, the company itself, not its founder Mr Reid, is the legal entity bound by the contract."
+  },
+  "72": {
+    "d": "A human being, as distinct from a company or other organisation, who can enter into contracts personally subject to capacity rules for age and mental ability.",
+    "e": "Lena, 42, a self-employed tailor in Riga, signs a 1,800-euro contract with a shop as a natural person, so she personally owes the work."
+  },
+  "73": {
+    "d": "The person responsible for overseeing a contract after signature, keeping records, monitoring obligations and deadlines, handling correspondence and flagging changes or disputes.",
+    "e": "As contract administrator at a hospital in Birmingham, Owen logs 75 supplier renewals a year and flags every missed delivery to the right operations manager."
+  }
+}

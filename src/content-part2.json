@@ -1,0 +1,326 @@
+{
+  "74": {
+    "d": "The rules deciding whether an agreement becomes a legally enforceable contract, covering offer, acceptance, consideration, intention, capacity, consent and legality.",
+    "e": "Priya and a builder shake hands on a 12,000 pound extension; whether that handshake binds them depends on every rule in this part of the map."
+  },
+  "75": {
+    "d": "The rules on how a contract is formed: one party makes a definite proposal and the other accepts it on exactly those terms, creating a binding agreement.",
+    "e": "Harbour Cafe emails a baker offering 200 croissants a week; the baker replies 'yes', and the contract is formed the moment that acceptance arrives."
+  },
+  "76": {
+    "d": "An offer is a clear proposal to contract on stated terms, made with the intention that acceptance alone will create a binding agreement.",
+    "e": "On 3 May, Harbour Cafe emails a baker offering to buy 200 croissants a week for 6 months at 1.10 pounds each, open for acceptance until 10 May."
+  },
+  "77": {
+    "d": "A statement or display that invites others to make an offer, rather than being an offer itself, so the speaker can still choose whether to accept.",
+    "e": "A vintage bicycle with a 150 pound price tag sits in the window of Lindqvist Cycles; that display invites customers to offer, not to accept."
+  },
+  "78": {
+    "d": "The ending of an offer automatically, without rejection, when its deadline passes, a reasonable time runs out, or a condition fails.",
+    "e": "Dev's offer to sell his van to his neighbour for 3,000 pounds expires at noon on Friday; when the neighbour calls on Saturday, nothing remains to accept."
+  },
+  "79": {
+    "d": "Withdrawal of an offer by the person who made it, effective only once the other party actually hears about it, before they have accepted.",
+    "e": "Tommaso offers to sell his motorbike to Ana for 2,500 pounds, then changes his mind; the offer is withdrawn only when Ana learns of it on Tuesday."
+  },
+  "80": {
+    "d": "A reply that changes the terms of an offer, which rejects the original offer and replaces it with a new one open to acceptance.",
+    "e": "Kwame offers to sell his printing press for 8,000 pounds; Nadia replies she will pay 7,200, and that counter-offer extinguishes Kwame's original offer."
+  },
+  "81": {
+    "d": "A separate binding agreement, usually paid for, in which one party keeps an offer open for a set period and cannot withdraw it early.",
+    "e": "Ines pays a landlord 500 pounds for the exclusive right to buy his warehouse for 90,000 pounds within 60 days; the landlord cannot revoke that offer meanwhile."
+  },
+  "82": {
+    "d": "An unqualified agreement to all the terms of an offer, communicated to the offeror, which turns the proposal into a binding contract.",
+    "e": "Sofia offers to paint Ben's flat for 900 pounds by 15 June; Ben replies 'agreed, 900 pounds, done by 15 June', and a contract now exists."
+  },
+  "83": {
+    "d": "The principle that an acceptance must match the offer exactly, with no changes or additions, or else it operates as a rejection and counter-offer.",
+    "e": "Rafiq offers 40 crates of olive oil delivered on Friday; the buyer accepts but adds 'delivery by Thursday', so the reply is a counter-offer, not a matching acceptance."
+  },
+  "84": {
+    "d": "A common-law rule that acceptance sent by post takes effect when posted, not when received, so a contract forms even if the letter arrives late.",
+    "e": "Aisha posts her acceptance of a 5,000 pound bookkeeping contract on Monday; the letter reaches the client on Thursday, but under the postal rule the deal bound them on Monday."
+  },
+  "85": {
+    "d": "Agreement signalled through actions rather than words, where the offeree behaves in a way that clearly shows they accept the offer's terms.",
+    "e": "A market stall offers to pay 50 pounds for each basket of strawberries left at its door; the farmer simply delivers 20 baskets, accepting by conduct."
+  },
+  "86": {
+    "d": "The principle that failing to reply to an offer does not amount to agreement; the offeror cannot force a contract by saying silence will count.",
+    "e": "Goran writes to a gym offering to sell his treadmill for 400 pounds, adding 'if I hear nothing by Friday, deal'; Friday passes with no reply, and no contract exists."
+  },
+  "87": {
+    "d": "A dispute where each side sends its own standard terms and claims they apply, leaving a court to decide whose terms, if any, became the contract.",
+    "e": "A furniture maker and a delivery firm each send 20-page terms with their paperwork; the maker's order form arrives last, and the court must decide which version governs."
+  },
+  "88": {
+    "d": "An offer kept open to be accepted repeatedly over a period, such as a promise to supply goods as and when the other party orders.",
+    "e": "A bakery promises a cafe it will supply up to 100 loaves daily for a year at 1.20 pounds each; each morning's order accepts that standing offer afresh."
+  },
+  "89": {
+    "d": "A process where a buyer invites competing bids for goods or works and accepts the best offer, or where a debtor formally offers payment of a debt.",
+    "e": "The city of Bergen invites bids to repave 3 km of cycle lane and accepts Nordvik Paving's 480,000 krone bid over four rival offers."
+  },
+  "90": {
+    "d": "The rules on what each side must give in exchange for the other's promise, and how a deed lets a promise bind without any exchange at all.",
+    "e": "A developer signs a deed promising to pay a village hall 10,000 pounds; the deed makes the promise binding even though the hall gives nothing in return."
+  },
+  "91": {
+    "d": "Something of value each party gives in exchange for the other's promise, which common-law systems require for a promise to be enforceable.",
+    "e": "A graphic designer promises a startup a new logo, and the startup promises to pay 1,500 pounds; each promise is the consideration for the other."
+  },
+  "92": {
+    "d": "Something done or given before a promise was made, which is generally not valid consideration in common-law systems because it was not bargained for.",
+    "e": "In March, Lena fixes her neighbour's leaking roof for free; in May the neighbour promises her 300 pounds, but that promise fails because the work was already done."
+  },
+  "93": {
+    "d": "Consideration that is still to be performed in the future, such as a promise to deliver goods or pay money later.",
+    "e": "On 1 April, a wine merchant promises to deliver 60 bottles in June, and the restaurant promises to pay 900 pounds on delivery; both sides' promises are still unperformed."
+  },
+  "94": {
+    "d": "Consideration that has already been fully performed, typically when a promise is exchanged for an act that is done at the time.",
+    "e": "A neighbour offers 25 pounds for the return of her lost cat, and Sam hands the cat back; Sam's act is executed consideration and the reward is now payable."
+  },
+  "95": {
+    "d": "The requirement that consideration must have real legal value, not merely something the law already requires or a vague, meaningless or impossible promise.",
+    "e": "A landlord in Leeds promises a tenant a 50 pound parking space in return for 'being a good tenant'; that promise is too vague to count as sufficient consideration."
+  },
+  "96": {
+    "d": "Whether the value exchanged is fair or roughly equal; courts generally do not examine this, so a poor bargain can still be a binding contract.",
+    "e": "Marek sells his 2,000 pound camera to a collector for just 50 pounds; the price is shockingly low, but the courts do not ask whether consideration is adequate."
+  },
+  "97": {
+    "d": "A token sum, often one pound or one dollar, given to make an agreement look like a bargain so that it becomes legally enforceable.",
+    "e": "To make his promise to transfer a family shop enforceable, Anton accepts a 1 pound coin from his nephew alongside the transfer papers."
+  },
+  "98": {
+    "d": "The rule that promising to do something one is already legally obliged to do, such as an existing contractual duty, is not fresh consideration for a new promise.",
+    "e": "Builder Okafor is already contracted to finish a house for 40,000 pounds; when the owner promises an extra 2,000 pounds to finish on time, that promise lacks consideration."
+  },
+  "99": {
+    "d": "Giving up a right one could otherwise exercise, such as suing or enforcing a claim, which can itself count as valid consideration.",
+    "e": "Marta believes she is owed 6,000 pounds and agrees not to sue for 90 days in exchange for a 2,000 pound payment; her forbearance supports the settlement."
+  },
+  "100": {
+    "d": "The rules on whether the parties meant to be legally bound, whether their terms are clear enough, and when writing, signatures or witnesses are required.",
+    "e": "Two friends agree to split a 50,000 pound lottery win, but a court asks whether they intended legal consequences and whether the deal was clear enough."
+  },
+  "101": {
+    "d": "The requirement that the parties must actually intend their agreement to be legally enforceable, not merely a social or family arrangement.",
+    "e": "A father tells his daughter he will give her 5,000 pounds if she passes her driving test; a court would likely find no intent to create legal relations."
+  },
+  "102": {
+    "d": "In common-law systems, the presumption that parties to a business agreement intend it to be legally binding, unless clear wording shows otherwise.",
+    "e": "Traders Exchange Ltd and a supplier sign an order worth 12,000 pounds; because it is a business deal, the law presumes they intended it to bind."
+  },
+  "103": {
+    "d": "Agreements between family members or friends that are usually presumed not to be legally binding, unless the circumstances clearly show a real intention to create legal relations.",
+    "e": "A brother and sister agree that whoever visits their mother most in 2027 inherits the family caravan; the arrangement is domestic, so neither expects the law to enforce it."
+  },
+  "104": {
+    "d": "The requirement that a contract's essential terms, such as price, parties and subject matter, must be clear and agreed so the court can enforce them.",
+    "e": "Two builders agree to 'sort out a fair price later' for a 30,000 pound renovation; with no workable way to set the price, the agreement may be void for uncertainty."
+  },
+  "105": {
+    "d": "A promise to settle terms later that is too vague to enforce, because the law cannot fill in what the parties have not yet agreed.",
+    "e": "Sana and a developer sign a 15-page heads of terms saying they will agree the rent 'in good faith next month'; courts treat such an agreement to agree as unenforceable."
+  },
+  "106": {
+    "d": "A promise by parties to negotiate in good faith toward a future deal; common-law courts generally do not enforce it as a binding obligation.",
+    "e": "After bidding on a 3 million pound rail project, two firms sign a letter promising to negotiate a joint venture in good faith; the promise itself is usually unenforceable."
+  },
+  "107": {
+    "d": "A promise that leaves one party free to do nothing or to decide later, so it is not real consideration and the agreement lacks a binding exchange.",
+    "e": "A gym promises to pay a trainer 200 pounds a month 'if we feel like running classes'; because the gym can simply do nothing, its promise is illusory."
+  },
+  "108": {
+    "d": "An arrangement where essential matters are left unsettled or undecided, so the parties have not reached a complete contract the court can enforce.",
+    "e": "Two companies agree to share a 500,000 pound grant but leave the split, the deadline and who signs cheques undecided; the agreement is too incomplete to enforce."
+  },
+  "109": {
+    "d": "The legal requirements that certain contracts be in writing, signed, witnessed or registered before they are valid or enforceable, beyond mere agreement.",
+    "e": "The sale of a house in New Zealand is not binding until the agreement is in writing and signed; oral agreement alone will not do, whatever the 600,000 dollar price."
+  },
+  "110": {
+    "d": "An old English law, copied in many common-law places, requiring certain contracts, notably for land or guarantees, to be evidenced in signed writing.",
+    "e": "In 1677 England's Parliament passed a law that a promise to answer for another person's debt must be in signed writing, a rule that still shapes guarantee contracts."
+  },
+  "111": {
+    "d": "The process of authenticating a signed document so a foreign country accepts it, often by a notary, a competent authority or an apostille certificate.",
+    "e": "Before a Dubai bank accepts a London company's power of attorney, the document is legalised: a notary checks it and the UAE embassy stamps it, taking 6 working days."
+  },
+  "112": {
+    "d": "The rules on whether a party is legally able to make a binding contract, which depends on age, mental ability, intoxication and, for companies, their powers.",
+    "e": "A 16-year-old in Glasgow buys a laptop on credit for 900 pounds; whether the shop can enforce that contract depends on the rules of capacity."
+  },
+  "113": {
+    "d": "A party's legal ability to make a binding agreement; those lacking it, such as young children or people unable to understand, may escape their contracts.",
+    "e": "A 7-year-old hands a toy shop 50 pounds for a model kit; because the child is too young to understand the deal, the shop must usually refund the money."
+  },
+  "114": {
+    "d": "A person below the legal age of adulthood, whose contracts are generally void or voidable, though contracts for necessities can bind them.",
+    "e": "At 16, Priyanka signs up for a 24-month gym membership in Manchester; she can avoid that contract, but she must still pay for food and essential clothing."
+  },
+  "115": {
+    "d": "Lack of mental ability to understand a transaction when making it; such a contract may be void or voidable, especially if the other side knew of the incapacity.",
+    "e": "A man with early dementia signs away his house for 40,000 pounds; if the buyer knew he could not grasp the sale, the contract may be set aside."
+  },
+  "116": {
+    "d": "Being so affected by drink or drugs that a party cannot understand the bargain; such a contract may be voidable if the other side knew or took advantage.",
+    "e": "After 8 pints at a wedding, Callum agrees to sell his boat for 900 pounds; if the buyer knew he was too drunk to understand, Callum may avoid the sale."
+  },
+  "117": {
+    "d": "A company's legal power to make contracts; modern law generally lets companies do anything a natural person can, unless their constitution limits them.",
+    "e": "Brightline Logistics Ltd, a delivery company, signs a 5-year lease for a new depot; as a registered company it has the same general contracting power as an individual."
+  },
+  "118": {
+    "d": "Latin for 'beyond the powers': an act outside what a company or public body is legally allowed to do, which may be invalid or unenforceable.",
+    "e": "A local council has no legal power to run a commercial ski resort and guarantees a 2 million pound loan for one; the guarantee is ultra vires and void."
+  },
+  "119": {
+    "d": "The legal appointment of an adult to make decisions, including contracts, for someone who lacks capacity, such as a child or person with a disability.",
+    "e": "After a stroke leaves Mr Adeyemi unable to manage his affairs, a court appoints his daughter as guardian to sign a 1,200 pound monthly care contract on his behalf."
+  },
+  "120": {
+    "d": "An express or implied decision by a person with a voidable contract to confirm it after gaining full capacity or knowledge, making it binding again.",
+    "e": "At 17, Joel buys a motorcycle for 3,000 pounds; on his 18th birthday he emails the dealer, 'I'm keeping the bike and paying as agreed', thereby reaffirming the contract."
+  },
+  "121": {
+    "d": "The rules on flaws that spoil a party's free consent, such as false statements, mistakes, pressure or exploitation, letting the wronged party escape or claim damages.",
+    "e": "A buyer lied to about a van's 120,000 miles, or pressured into signing at gunpoint, can invoke a vitiating factor and ask a court to undo the deal."
+  },
+  "122": {
+    "d": "A false statement of fact made by one party before contracting that induces the other to sign; it can make the contract voidable or give a right to damages.",
+    "e": "Selling his boat, Ewan claims it has a new engine when it is 12 years old; the buyer relied on that false statement, so the sale is voidable for misrepresentation."
+  },
+  "123": {
+    "d": "A false statement made knowingly, without belief in its truth, or recklessly, which lets the wronged party rescind and claim damages for deceit.",
+    "e": "A seller shows a forged service history to convince a buyer that a car with 180,000 miles has done only 40,000; the buyer can sue for deceit and rescind."
+  },
+  "124": {
+    "d": "A false statement made carelessly or without reasonable grounds for believing it, which gives the wronged party a right to damages and usually rescission.",
+    "e": "An estate agent tells a buyer a flat has 3 bedrooms without checking the plans; the buyer pays 250,000 pounds relying on that careless statement and later claims damages."
+  },
+  "125": {
+    "d": "A false statement made honestly and with reasonable grounds to believe it true, which generally allows the wronged party to rescind but not claim damages.",
+    "e": "A widow sells a painting for 800 pounds, honestly believing it is an original worth 6,000; the buyer, who relied on that honest error, can seek rescission."
+  },
+  "126": {
+    "d": "The causal link between a false statement and the victim's decision to contract; the statement must actually persuade them, not merely be one of many reasons.",
+    "e": "A buyer would have bought the 300,000 pound flat anyway, but the agent's claim about a planned park did tip the decision; that claim induced the purchase."
+  },
+  "127": {
+    "d": "A false assumption about facts or law shared or held by the parties when contracting, which can sometimes make a contract void or voidable.",
+    "e": "Noor buys what both sides believe is a gold ring for 250 pounds at a market; it is actually brass, and she argues the shared mistake should undo the sale."
+  },
+  "128": {
+    "d": "A mistake shared by both parties about the same fundamental fact, such as a thing already destroyed or owned by another, which can void the contract.",
+    "e": "A dealer sells a warehouse of 500 tonnes of grain that, unknown to both sides, had already burned down; the common mistake makes the sale void."
+  },
+  "129": {
+    "d": "A mistake where each party misunderstands the other's intention about the same term, so they are at cross-purposes and there may be no real agreement.",
+    "e": "Hugo offers to sell his 'prize stallion' for 5,000 pounds, meaning one horse, while Idris thinks he is buying another in the same paddock; they are at cross-purposes."
+  },
+  "130": {
+    "d": "A mistake made by only one party about a term, such as the identity of the other or a price, which rarely voids the contract unless the other side knew.",
+    "e": "Amina offers to sell her laptop for 150 pounds, meaning per month, but the buyer reads it as a one-off price; her mistake is one-sided and the contract stands."
+  },
+  "131": {
+    "d": "Pressure in the form of violence, threats or unlawful imprisonment that forces a party to agree, making the contract voidable because consent was overborne.",
+    "e": "When a creditor threatens to break Dario's arm unless he signs a guarantee for his brother's 10,000 pound debt, the guarantee is voidable for duress."
+  },
+  "132": {
+    "d": "Pressure through unlawful financial or commercial threats, such as withholding payment, that leaves a party no practical choice but to agree.",
+    "e": "A builder demands an extra 15,000 pounds midway through a job, threatening to walk off site unless the hotel owner pays that day; the owner signs under economic duress."
+  },
+  "133": {
+    "d": "Pressure that is not overt coercion but a relationship of trust that one party abuses to get an unfair advantage, making the contract voidable.",
+    "e": "An elderly widower, recovering from surgery, signs over his 250,000 pound house to the carer who handled all his affairs; the law presumes undue influence."
+  },
+  "134": {
+    "d": "A bargain so one-sided and exploitative, typically where a stronger party takes advantage of a weaker one's vulnerability, that a court refuses to enforce it.",
+    "e": "A grieving widow sells a 400,000 pound house for 60,000 pounds to a property firm that knows she is desperate; a court may set aside the unconscionable bargain."
+  },
+  "135": {
+    "d": "Latin for 'not my deed': a defence where a signer, mistaken about the document's basic nature, shows they did not truly consent to it.",
+    "e": "A shopkeeper with poor eyesight signs a paper he believes is a stock receipt but which is actually a guarantee for a 30,000 pound loan; he pleads non est factum."
+  },
+  "136": {
+    "d": "The rules on agreements the law refuses to enforce because they break a statute, commit a crime or tort, or offend public policy, plus how courts handle them.",
+    "e": "A courier agrees to carry 20 unlicensed guns across a border for 5,000 pounds; the law will refuse to help either side enforce that illegal agreement."
+  },
+  "137": {
+    "d": "The quality that makes a contract unenforceable because its purpose or performance breaks the law or harms the public interest, whether by statute or common law.",
+    "e": "A roofer agrees to work without the required licence for a 3,000 pound cash job; the agreement is tainted by illegality and the roofer cannot sue for payment."
+  },
+  "138": {
+    "d": "Illegality arising when a statute expressly or by implication forbids a type of contract or its performance, making the agreement unenforceable or void.",
+    "e": "A loan at 90 percent interest violates a 40 percent legal cap for consumer credit; the lender cannot enforce the agreement because statute forbids such terms."
+  },
+  "139": {
+    "d": "Unenforceability created by judge-made law rather than a statute, where a contract harms public policy, such as by committing a crime, fraud or corruption.",
+    "e": "A consultant agrees to pay a council official 10,000 pounds to leak confidential tenders; the bribery agreement is illegal at common law and cannot be enforced."
+  },
+  "140": {
+    "d": "A clause limiting someone's freedom to work, compete or run a business, which is void unless reasonable for the parties and the public interest.",
+    "e": "When a senior sales manager leaves a software firm, her 18-month ban on working for rivals is enforceable only if it protects a genuine secret and is reasonable."
+  },
+  "141": {
+    "d": "An agreement whose outcome depends purely on chance or an uncertain future event, where each side stakes something; many systems refuse to enforce it.",
+    "e": "Two friends in Nairobi bet 5,000 shillings on which horse wins the next race; a wagering contract of this kind is often unenforceable through the courts."
+  },
+  "142": {
+    "d": "Latin for 'in equal fault': both parties share blame for an illegal agreement, so neither can recover from the other for it.",
+    "e": "Two smugglers each put up 5,000 pounds for a cargo of untaxed cigarettes and then fall out over the profits; being equally at fault, neither can sue."
+  },
+  "143": {
+    "d": "Latin for 'from a wrongful cause': a principle that a person cannot build a legal claim on their own illegal or immoral act.",
+    "e": "A getaway driver hurt while fleeing a 200,000 pound bank robbery cannot sue his accomplice for the crash, because his claim rests on his own crime."
+  },
+  "144": {
+    "d": "The court's power to cut out an unlawful or unreasonable clause and keep the rest of the contract alive, when the parts can fairly be separated.",
+    "e": "A distribution deal includes a 5-year worldwide non-compete that is far too wide; the judge strikes out that clause but leaves the 20-year supply terms standing."
+  },
+  "145": {
+    "d": "The rules on who can enforce a contract, how outsiders may gain rights as beneficiaries, and how rights or duties can be moved to new parties.",
+    "e": "A courier promises a shop to deliver 30 parcels to a customer, but only the shop and courier are parties; this section explains whether the customer can sue."
+  },
+  "146": {
+    "d": "The common-law principle that only the parties to a contract may enforce it or be bound by it, so outsiders generally cannot sue on it.",
+    "e": "Amara pays a builder 9,000 pounds to renovate her mother's kitchen; when the work is shoddy, her mother cannot sue, being no party to the contract."
+  },
+  "147": {
+    "d": "An outsider whom a contract is expressly meant to benefit; modern statutes and some civil-law systems let that person enforce the promised benefit directly.",
+    "e": "A father takes out a life insurance policy naming his daughter as beneficiary; under a third-party beneficiary statute she can claim the 100,000 pound payout directly."
+  },
+  "148": {
+    "d": "A separate side agreement built on an assurance given by one party, which induces the other to enter the main contract and can be enforced alongside it.",
+    "e": "A car dealer assures a buyer that a 3-year warranty comes with the 12,000 pound car, though the written contract is silent; the assurance forms a collateral contract."
+  },
+  "149": {
+    "d": "A transfer of a party's rights under an existing contract, such as the right to be paid, to someone else, usually by writing and notice to the debtor.",
+    "e": "A freelance translator bills a publisher 4,000 pounds, then signs a written assignment giving her bank the right to collect that money; the bank now owns the claim."
+  },
+  "150": {
+    "d": "Replacing one party to a contract with a new party by agreement of all concerned, which wipes out the old contract and creates a fresh one.",
+    "e": "A bakery wants a new company to take over its 3-year flour supply deal; it asks the supplier to accept the swap, and all three sign a novation."
+  },
+  "151": {
+    "d": "Arranging for another person to perform one's contractual obligations, while the original party usually remains responsible if the work is done badly.",
+    "e": "A wedding photographer hires a second shooter to cover a 6-hour reception; she still owes the couple the photographs and must answer if the substitute fails to turn up."
+  },
+  "152": {
+    "d": "The party who holds a contractual right and transfers it to someone else, losing that right once a valid assignment takes effect.",
+    "e": "Landlord Green sells her right to collect 1,200 pounds a month in shop rent to an investor; Green is the assignor and steps out of the rent claim."
+  },
+  "153": {
+    "d": "The party who receives a transferred contractual right and can enforce it against the other original party, subject to the same defences.",
+    "e": "After purchasing a logistics firm's invoices, Oakfield Finance becomes the assignee and collects 18,000 pounds from a retailer that originally owed the money to the firm."
+  },
+  "154": {
+    "d": "A contract term that prohibits or restricts a party from transferring its rights to a third party, so any attempted assignment may be ineffective or a breach.",
+    "e": "A software licence bars the customer from assigning its rights without the vendor's written consent; when the customer sells the licence for 8,000 pounds anyway, that transfer breaches the clause."
+  }
+}

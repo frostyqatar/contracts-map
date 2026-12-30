@@ -1,0 +1,3539 @@
+[
+ {
+  "id": 0,
+  "name": "Contracts",
+  "depth": 0,
+  "parent": null,
+  "children": [
+   1,
+   74,
+   155,
+   231,
+   299,
+   358
+  ]
+ },
+ {
+  "id": 1,
+  "name": "Contract Foundations",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   2,
+   15,
+   26,
+   36,
+   52,
+   64
+  ]
+ },
+ {
+  "id": 2,
+  "name": "What a Contract Is",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Contract",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 4,
+  "name": "Contract law",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 5,
+  "name": "Agreement",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 6,
+  "name": "Promise",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 7,
+  "name": "Legally binding agreement",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 8,
+  "name": "Bilateral contract",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 9,
+  "name": "Unilateral contract",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 10,
+  "name": "Contractual obligation",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 11,
+  "name": "Valid contract",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 12,
+  "name": "Void agreement",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 13,
+  "name": "Contractual relationship",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 14,
+  "name": "Quasi-contract",
+  "depth": 3,
+  "parent": 2,
+  "children": []
+ },
+ {
+  "id": 15,
+  "name": "Sources and Legal Systems",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Common law",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 17,
+  "name": "Civil law system",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 18,
+  "name": "Statute law",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 19,
+  "name": "Judicial precedent",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 20,
+  "name": "Uniform Commercial Code (UCC)",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 21,
+  "name": "CISG (UN sales convention)",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 22,
+  "name": "UNIDROIT Principles",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 23,
+  "name": "Lex mercatoria",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 24,
+  "name": "Customary law",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 25,
+  "name": "Soft law",
+  "depth": 3,
+  "parent": 15,
+  "children": []
+ },
+ {
+  "id": 26,
+  "name": "Freedom and Limits of Contract",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Freedom of contract",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 28,
+  "name": "Sanctity of contract",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 29,
+  "name": "Pacta sunt servanda",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 30,
+  "name": "Good faith",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 31,
+  "name": "Duty of fair dealing",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 32,
+  "name": "Mandatory rules",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 33,
+  "name": "Consumer protection",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 34,
+  "name": "Public policy",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 35,
+  "name": "Contractual justice",
+  "depth": 3,
+  "parent": 26,
+  "children": []
+ },
+ {
+  "id": 36,
+  "name": "Classifying Contracts",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Express contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 38,
+  "name": "Implied contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 39,
+  "name": "Oral contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 40,
+  "name": "Written contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 41,
+  "name": "Formal contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 42,
+  "name": "Simple contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 43,
+  "name": "Deed",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 44,
+  "name": "Void contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 45,
+  "name": "Voidable contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 46,
+  "name": "Unenforceable contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 47,
+  "name": "Illegal contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 48,
+  "name": "Executed contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 49,
+  "name": "Executory contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 50,
+  "name": "Aleatory contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 51,
+  "name": "Adhesion contract",
+  "depth": 3,
+  "parent": 36,
+  "children": []
+ },
+ {
+  "id": 52,
+  "name": "Contract Lifecycle",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ]
+ },
+ {
+  "id": 53,
+  "name": "Pre-contractual negotiation",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 54,
+  "name": "Letter of intent",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 55,
+  "name": "Memorandum of understanding",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 56,
+  "name": "Term sheet",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 57,
+  "name": "Contract execution",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 58,
+  "name": "Contract performance",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 59,
+  "name": "Contract management",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 60,
+  "name": "Contract amendment",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 61,
+  "name": "Contract renewal",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 62,
+  "name": "Contract termination",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 63,
+  "name": "Contract close-out",
+  "depth": 3,
+  "parent": 52,
+  "children": []
+ },
+ {
+  "id": 64,
+  "name": "Contract Participants",
+  "depth": 2,
+  "parent": 1,
+  "children": [
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73
+  ]
+ },
+ {
+  "id": 65,
+  "name": "Party",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 66,
+  "name": "Promisor",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 67,
+  "name": "Promisee",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 68,
+  "name": "Offeror",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 69,
+  "name": "Offeree",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 70,
+  "name": "Third party",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 71,
+  "name": "Legal entity",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 72,
+  "name": "Natural person",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 73,
+  "name": "Contract administrator",
+  "depth": 3,
+  "parent": 64,
+  "children": []
+ },
+ {
+  "id": 74,
+  "name": "Formation and Validity",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   75,
+   90,
+   100,
+   112,
+   121,
+   136,
+   145
+  ]
+ },
+ {
+  "id": 75,
+  "name": "Offer and Acceptance",
+  "depth": 2,
+  "parent": 74,
+  "children": [
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89
+  ]
+ },
+ {
+  "id": 76,
+  "name": "Offer",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 77,
+  "name": "Invitation to treat",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 78,
+  "name": "Offer lapse",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 79,
+  "name": "Revocation of offer",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 80,
+  "name": "Counter-offer",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 81,
+  "name": "Option contract",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 82,
+  "name": "Acceptance",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 83,
+  "name": "Mirror image rule",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 84,
+  "name": "Postal acceptance rule",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 85,
+  "name": "Acceptance by conduct",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 86,
+  "name": "Silence as acceptance",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 87,
+  "name": "Battle of the forms",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 88,
+  "name": "Standing offer",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 89,
+  "name": "Tender",
+  "depth": 3,
+  "parent": 75,
+  "children": []
+ },
+ {
+  "id": 90,
+  "name": "Consideration and Deeds",
+  "depth": 2,
+  "parent": 74,
+  "children": [
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99
+  ]
+ },
+ {
+  "id": 91,
+  "name": "Consideration",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 92,
+  "name": "Past consideration",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 93,
+  "name": "Executory consideration",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 94,
+  "name": "Executed consideration",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 95,
+  "name": "Sufficiency of consideration",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 96,
+  "name": "Adequacy of consideration",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 97,
+  "name": "Nominal consideration",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 98,
+  "name": "Pre-existing duty rule",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 99,
+  "name": "Forbearance",
+  "depth": 3,
+  "parent": 90,
+  "children": []
+ },
+ {
+  "id": 100,
+  "name": "Intention, Certainty and Formalities",
+  "depth": 2,
+  "parent": 74,
+  "children": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111
+  ]
+ },
+ {
+  "id": 101,
+  "name": "Intention to create legal relations",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 102,
+  "name": "Commercial intention presumption",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 103,
+  "name": "Social and domestic agreements",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 104,
+  "name": "Certainty of terms",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 105,
+  "name": "Agreement to agree",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 106,
+  "name": "Agreement to negotiate",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 107,
+  "name": "Illusory promise",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 108,
+  "name": "Incomplete agreement",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 109,
+  "name": "Formalities",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 110,
+  "name": "Statute of frauds",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 111,
+  "name": "Document legalisation",
+  "depth": 3,
+  "parent": 100,
+  "children": []
+ },
+ {
+  "id": 112,
+  "name": "Capacity",
+  "depth": 2,
+  "parent": 74,
+  "children": [
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120
+  ]
+ },
+ {
+  "id": 113,
+  "name": "Capacity to contract",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 114,
+  "name": "Minor",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 115,
+  "name": "Mental incapacity",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 116,
+  "name": "Intoxication",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 117,
+  "name": "Corporate capacity",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 118,
+  "name": "Ultra vires",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 119,
+  "name": "Guardianship",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 120,
+  "name": "Reaffirmation",
+  "depth": 3,
+  "parent": 112,
+  "children": []
+ },
+ {
+  "id": 121,
+  "name": "Consent and Vitiating Factors",
+  "depth": 2,
+  "parent": 74,
+  "children": [
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
+  ]
+ },
+ {
+  "id": 122,
+  "name": "Misrepresentation",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 123,
+  "name": "Fraudulent misrepresentation",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 124,
+  "name": "Negligent misrepresentation",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 125,
+  "name": "Innocent misrepresentation",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 126,
+  "name": "Inducement",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 127,
+  "name": "Mistake",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 128,
+  "name": "Common mistake",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 129,
+  "name": "Mutual mistake",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 130,
+  "name": "Unilateral mistake",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 131,
+  "name": "Duress",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 132,
+  "name": "Economic duress",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 133,
+  "name": "Undue influence",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 134,
+  "name": "Unconscionable bargain",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 135,
+  "name": "Non est factum",
+  "depth": 3,
+  "parent": 121,
+  "children": []
+ },
+ {
+  "id": 136,
+  "name": "Illegality and Public Policy",
+  "depth": 2,
+  "parent": 74,
+  "children": [
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144
+  ]
+ },
+ {
+  "id": 137,
+  "name": "Illegality",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 138,
+  "name": "Statutory illegality",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 139,
+  "name": "Common law illegality",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 140,
+  "name": "Restraint of trade",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 141,
+  "name": "Wagering contract",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 142,
+  "name": "In pari delicto",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 143,
+  "name": "Ex turpi causa",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 144,
+  "name": "Severance of illegal terms",
+  "depth": 3,
+  "parent": 136,
+  "children": []
+ },
+ {
+  "id": 145,
+  "name": "Privity and Third Parties",
+  "depth": 2,
+  "parent": 74,
+  "children": [
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154
+  ]
+ },
+ {
+  "id": 146,
+  "name": "Privity of contract",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 147,
+  "name": "Third-party beneficiary",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 148,
+  "name": "Collateral contract",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 149,
+  "name": "Assignment",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 150,
+  "name": "Novation",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 151,
+  "name": "Delegation of duties",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 152,
+  "name": "Assignor",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 153,
+  "name": "Assignee",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 154,
+  "name": "Anti-assignment clause",
+  "depth": 3,
+  "parent": 145,
+  "children": []
+ },
+ {
+  "id": 155,
+  "name": "Terms, Interpretation and Drafting",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   156,
+   169,
+   179,
+   192,
+   208,
+   221
+  ]
+ },
+ {
+  "id": 156,
+  "name": "Express Terms",
+  "depth": 2,
+  "parent": 155,
+  "children": [
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168
+  ]
+ },
+ {
+  "id": 157,
+  "name": "Express term",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 158,
+  "name": "Representation",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 159,
+  "name": "Mere representation",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 160,
+  "name": "Warranty",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 161,
+  "name": "Condition",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 162,
+  "name": "Innominate term",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 163,
+  "name": "Recital",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 164,
+  "name": "Operative provision",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 165,
+  "name": "Incorporation by reference",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 166,
+  "name": "Entire agreement clause",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 167,
+  "name": "Order of precedence",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 168,
+  "name": "Schedules and annexes",
+  "depth": 3,
+  "parent": 156,
+  "children": []
+ },
+ {
+  "id": 169,
+  "name": "Implied Terms",
+  "depth": 2,
+  "parent": 155,
+  "children": [
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178
+  ]
+ },
+ {
+  "id": 170,
+  "name": "Implied term",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 171,
+  "name": "Implied term in fact",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 172,
+  "name": "Implied term in law",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 173,
+  "name": "Implied term by custom",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 174,
+  "name": "Term implied by statute",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 175,
+  "name": "Business efficacy test",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 176,
+  "name": "Officious bystander test",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 177,
+  "name": "Necessity test",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 178,
+  "name": "Standard implied warranties",
+  "depth": 3,
+  "parent": 169,
+  "children": []
+ },
+ {
+  "id": 179,
+  "name": "Interpretation and Construction",
+  "depth": 2,
+  "parent": 155,
+  "children": [
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189,
+   190,
+   191
+  ]
+ },
+ {
+  "id": 180,
+  "name": "Contract interpretation",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 181,
+  "name": "Literal interpretation",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 182,
+  "name": "Purposive interpretation",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 183,
+  "name": "Contextual interpretation",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 184,
+  "name": "Commercial common sense",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 185,
+  "name": "Contra proferentem",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 186,
+  "name": "Ejusdem generis rule",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 187,
+  "name": "Expressio unius rule",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 188,
+  "name": "Ordinary meaning",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 189,
+  "name": "Matrix of fact",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 190,
+  "name": "Parol evidence rule",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 191,
+  "name": "Ambiguity",
+  "depth": 3,
+  "parent": 179,
+  "children": []
+ },
+ {
+  "id": 192,
+  "name": "Clauses and Boilerplate",
+  "depth": 2,
+  "parent": 155,
+  "children": [
+   193,
+   194,
+   195,
+   196,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207
+  ]
+ },
+ {
+  "id": 193,
+  "name": "Boilerplate clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 194,
+  "name": "Exclusion clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 195,
+  "name": "Limitation of liability clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 196,
+  "name": "Liquidated damages clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 197,
+  "name": "Penalty clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 198,
+  "name": "Force majeure clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 199,
+  "name": "Hardship clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 200,
+  "name": "Governing law clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 201,
+  "name": "Jurisdiction clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 202,
+  "name": "Arbitration clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 203,
+  "name": "Notices clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 204,
+  "name": "Severability clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 205,
+  "name": "Variation clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 206,
+  "name": "Waiver clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 207,
+  "name": "Time is of the essence clause",
+  "depth": 3,
+  "parent": 192,
+  "children": []
+ },
+ {
+  "id": 208,
+  "name": "Drafting and Negotiation",
+  "depth": 2,
+  "parent": 155,
+  "children": [
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220
+  ]
+ },
+ {
+  "id": 209,
+  "name": "Contract drafting",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 210,
+  "name": "Plain language drafting",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 211,
+  "name": "Defined term",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 212,
+  "name": "Negotiation",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 213,
+  "name": "Redline",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 214,
+  "name": "Due diligence",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 215,
+  "name": "Contract review",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 216,
+  "name": "Clause library",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 217,
+  "name": "Negotiation playbook",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 218,
+  "name": "Approval workflow",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 219,
+  "name": "Draft version control",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 220,
+  "name": "Signing authority",
+  "depth": 3,
+  "parent": 208,
+  "children": []
+ },
+ {
+  "id": 221,
+  "name": "Signing and Execution",
+  "depth": 2,
+  "parent": 155,
+  "children": [
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230
+  ]
+ },
+ {
+  "id": 222,
+  "name": "Signature",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 223,
+  "name": "Electronic signature",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 224,
+  "name": "Wet-ink signature",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 225,
+  "name": "Witness",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 226,
+  "name": "Notarisation",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 227,
+  "name": "Power of attorney",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 228,
+  "name": "Counterpart",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 229,
+  "name": "Execution block",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 230,
+  "name": "Effective date",
+  "depth": 3,
+  "parent": 221,
+  "children": []
+ },
+ {
+  "id": 231,
+  "name": "Performance, Breach and Remedies",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   232,
+   243,
+   257,
+   273,
+   287
+  ]
+ },
+ {
+  "id": 232,
+  "name": "Performing the Contract",
+  "depth": 2,
+  "parent": 231,
+  "children": [
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242
+  ]
+ },
+ {
+  "id": 233,
+  "name": "Performance",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 234,
+  "name": "Complete performance",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 235,
+  "name": "Substantial performance",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 236,
+  "name": "Partial performance",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 237,
+  "name": "Tender of performance",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 238,
+  "name": "Time for performance",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 239,
+  "name": "Place of performance",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 240,
+  "name": "Payment obligation",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 241,
+  "name": "Delivery obligation",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 242,
+  "name": "Duty to cooperate",
+  "depth": 3,
+  "parent": 232,
+  "children": []
+ },
+ {
+  "id": 243,
+  "name": "Breach and Termination",
+  "depth": 2,
+  "parent": 231,
+  "children": [
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256
+  ]
+ },
+ {
+  "id": 244,
+  "name": "Breach of contract",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 245,
+  "name": "Actual breach",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 246,
+  "name": "Anticipatory breach",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 247,
+  "name": "Repudiatory breach",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 248,
+  "name": "Material breach",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 249,
+  "name": "Fundamental breach",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 250,
+  "name": "Repudiation",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 251,
+  "name": "Termination for breach",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 252,
+  "name": "Termination for convenience",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 253,
+  "name": "Wrongful termination",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 254,
+  "name": "Notice of termination",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 255,
+  "name": "Cure period",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 256,
+  "name": "Affirmation of contract",
+  "depth": 3,
+  "parent": 243,
+  "children": []
+ },
+ {
+  "id": 257,
+  "name": "Damages and Compensation",
+  "depth": 2,
+  "parent": 231,
+  "children": [
+   258,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   272
+  ]
+ },
+ {
+  "id": 258,
+  "name": "Damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 259,
+  "name": "Compensatory damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 260,
+  "name": "Expectation damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 261,
+  "name": "Reliance damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 262,
+  "name": "Restitutionary damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 263,
+  "name": "Nominal damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 264,
+  "name": "Direct damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 265,
+  "name": "Consequential damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 266,
+  "name": "General damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 267,
+  "name": "Special damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 268,
+  "name": "Liquidated damages",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 269,
+  "name": "Mitigation of loss",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 270,
+  "name": "Remoteness of damage",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 271,
+  "name": "Causation in contract",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 272,
+  "name": "Wasted expenditure",
+  "depth": 3,
+  "parent": 257,
+  "children": []
+ },
+ {
+  "id": 273,
+  "name": "Equitable and Other Remedies",
+  "depth": 2,
+  "parent": 231,
+  "children": [
+   274,
+   275,
+   276,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   284,
+   285,
+   286
+  ]
+ },
+ {
+  "id": 274,
+  "name": "Specific performance",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 275,
+  "name": "Injunction",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 276,
+  "name": "Rescission",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 277,
+  "name": "Rectification",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 278,
+  "name": "Quantum meruit",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 279,
+  "name": "Account of profits",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 280,
+  "name": "Declaratory relief",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 281,
+  "name": "Debt claim",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 282,
+  "name": "Action for the price",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 283,
+  "name": "Set-off",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 284,
+  "name": "Lien",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 285,
+  "name": "Restitution",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 286,
+  "name": "Deposit and forfeiture",
+  "depth": 3,
+  "parent": 273,
+  "children": []
+ },
+ {
+  "id": 287,
+  "name": "Remedy Limits and Procedure",
+  "depth": 2,
+  "parent": 231,
+  "children": [
+   288,
+   289,
+   290,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   298
+  ]
+ },
+ {
+  "id": 288,
+  "name": "Limitation period",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 289,
+  "name": "Contractual time bar",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 290,
+  "name": "Laches",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 291,
+  "name": "Notice of claim",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 292,
+  "name": "Liability cap",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 293,
+  "name": "Indemnity",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 294,
+  "name": "Contribution",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 295,
+  "name": "Subrogation",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 296,
+  "name": "Interest on late payment",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 297,
+  "name": "Cost of recovery",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 298,
+  "name": "Dispute escalation",
+  "depth": 3,
+  "parent": 287,
+  "children": []
+ },
+ {
+  "id": 299,
+  "name": "Excuses, Discharge and Defences",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   300,
+   311,
+   322,
+   333,
+   345
+  ]
+ },
+ {
+  "id": 300,
+  "name": "Discharge of Contract",
+  "depth": 2,
+  "parent": 299,
+  "children": [
+   301,
+   302,
+   303,
+   304,
+   305,
+   306,
+   307,
+   308,
+   309,
+   310
+  ]
+ },
+ {
+  "id": 301,
+  "name": "Discharge by performance",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 302,
+  "name": "Discharge by agreement",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 303,
+  "name": "Discharge by breach",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 304,
+  "name": "Discharge by frustration",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 305,
+  "name": "Release",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 306,
+  "name": "Accord and satisfaction",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 307,
+  "name": "Waiver",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 308,
+  "name": "Merger",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 309,
+  "name": "Substituted contract",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 310,
+  "name": "Discharge by operation of law",
+  "depth": 3,
+  "parent": 300,
+  "children": []
+ },
+ {
+  "id": 311,
+  "name": "Frustration and Impossibility",
+  "depth": 2,
+  "parent": 299,
+  "children": [
+   312,
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   319,
+   320,
+   321
+  ]
+ },
+ {
+  "id": 312,
+  "name": "Frustration of contract",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 313,
+  "name": "Frustrating event",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 314,
+  "name": "Impossibility",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 315,
+  "name": "Impracticability",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 316,
+  "name": "Supervening illegality",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 317,
+  "name": "Destruction of subject matter",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 318,
+  "name": "Death or incapacity",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 319,
+  "name": "Non-occurrence of event",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 320,
+  "name": "Self-induced frustration",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 321,
+  "name": "Change of circumstances",
+  "depth": 3,
+  "parent": 311,
+  "children": []
+ },
+ {
+  "id": 322,
+  "name": "Force Majeure and Hardship",
+  "depth": 2,
+  "parent": 299,
+  "children": [
+   323,
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331,
+   332
+  ]
+ },
+ {
+  "id": 323,
+  "name": "Force majeure event",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 324,
+  "name": "Force majeure notice",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 325,
+  "name": "Force majeure relief",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 326,
+  "name": "Excused delay",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 327,
+  "name": "Extension of time",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 328,
+  "name": "Suspension of performance",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 329,
+  "name": "Prolonged force majeure",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 330,
+  "name": "Hardship renegotiation",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 331,
+  "name": "Material adverse change clause",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 332,
+  "name": "Supply chain disruption",
+  "depth": 3,
+  "parent": 322,
+  "children": []
+ },
+ {
+  "id": 333,
+  "name": "Estoppel and Fairness",
+  "depth": 2,
+  "parent": 299,
+  "children": [
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341,
+   342,
+   343,
+   344
+  ]
+ },
+ {
+  "id": 334,
+  "name": "Estoppel",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 335,
+  "name": "Promissory estoppel",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 336,
+  "name": "Proprietary estoppel",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 337,
+  "name": "Estoppel by convention",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 338,
+  "name": "Estoppel by representation",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 339,
+  "name": "Election",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 340,
+  "name": "Acquiescence",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 341,
+  "name": "Legitimate expectation",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 342,
+  "name": "Unconscionability",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 343,
+  "name": "Good faith in performance",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 344,
+  "name": "Proportionality",
+  "depth": 3,
+  "parent": 333,
+  "children": []
+ },
+ {
+  "id": 345,
+  "name": "Rescission and Restitution",
+  "depth": 2,
+  "parent": 299,
+  "children": [
+   346,
+   347,
+   348,
+   349,
+   350,
+   351,
+   352,
+   353,
+   354,
+   355,
+   356,
+   357
+  ]
+ },
+ {
+  "id": 346,
+  "name": "Defence to a contract claim",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 347,
+  "name": "Unclean hands",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 348,
+  "name": "Illegality defence",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 349,
+  "name": "Limitation defence",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 350,
+  "name": "Rescission for misrepresentation",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 351,
+  "name": "Restitutio in integrum",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 352,
+  "name": "Bars to rescission",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 353,
+  "name": "Change of position",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 354,
+  "name": "Unjust enrichment",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 355,
+  "name": "Restitution after termination",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 356,
+  "name": "Money had and received",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 357,
+  "name": "Loss of bargain",
+  "depth": 3,
+  "parent": 345,
+  "children": []
+ },
+ {
+  "id": 358,
+  "name": "Commercial Contracts and Practice",
+  "depth": 1,
+  "parent": 0,
+  "children": [
+   359,
+   375,
+   386,
+   400,
+   413,
+   424
+  ]
+ },
+ {
+  "id": 359,
+  "name": "Commercial Contract Types",
+  "depth": 2,
+  "parent": 358,
+  "children": [
+   360,
+   361,
+   362,
+   363,
+   364,
+   365,
+   366,
+   367,
+   368,
+   369,
+   370,
+   371,
+   372,
+   373,
+   374
+  ]
+ },
+ {
+  "id": 360,
+  "name": "Sale of goods contract",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 361,
+  "name": "Supply of services contract",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 362,
+  "name": "Distribution agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 363,
+  "name": "Franchise agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 364,
+  "name": "Agency agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 365,
+  "name": "Licensing agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 366,
+  "name": "Lease agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 367,
+  "name": "Loan agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 368,
+  "name": "Guarantee",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 369,
+  "name": "Construction contract",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 370,
+  "name": "Consultancy agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 371,
+  "name": "Software licence",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 372,
+  "name": "SaaS agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 373,
+  "name": "Joint venture agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 374,
+  "name": "Partnership agreement",
+  "depth": 3,
+  "parent": 359,
+  "children": []
+ },
+ {
+  "id": 375,
+  "name": "Consumer and Standard Form Contracts",
+  "depth": 2,
+  "parent": 358,
+  "children": [
+   376,
+   377,
+   378,
+   379,
+   380,
+   381,
+   382,
+   383,
+   384,
+   385
+  ]
+ },
+ {
+  "id": 376,
+  "name": "Consumer contract",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 377,
+  "name": "Standard form contract",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 378,
+  "name": "Unfair contract terms",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 379,
+  "name": "Unfair term",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 380,
+  "name": "Transparency requirement",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 381,
+  "name": "Right of withdrawal",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 382,
+  "name": "Cooling-off period",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 383,
+  "name": "Distance selling contract",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 384,
+  "name": "Consumer guarantee",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 385,
+  "name": "Standard terms and conditions",
+  "depth": 3,
+  "parent": 375,
+  "children": []
+ },
+ {
+  "id": 386,
+  "name": "Specific Commercial Clauses",
+  "depth": 2,
+  "parent": 358,
+  "children": [
+   387,
+   388,
+   389,
+   390,
+   391,
+   392,
+   393,
+   394,
+   395,
+   396,
+   397,
+   398,
+   399
+  ]
+ },
+ {
+  "id": 387,
+  "name": "Non-disclosure agreement",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 388,
+  "name": "Confidentiality clause",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 389,
+  "name": "Non-compete clause",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 390,
+  "name": "Non-solicitation clause",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 391,
+  "name": "Exclusivity clause",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 392,
+  "name": "Most favoured nation clause",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 393,
+  "name": "Minimum purchase obligation",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 394,
+  "name": "Service level agreement",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 395,
+  "name": "Service credit",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 396,
+  "name": "Retention of title clause",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 397,
+  "name": "Incoterms",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 398,
+  "name": "Price escalation clause",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 399,
+  "name": "Audit right",
+  "depth": 3,
+  "parent": 386,
+  "children": []
+ },
+ {
+  "id": 400,
+  "name": "Dispute Resolution",
+  "depth": 2,
+  "parent": 358,
+  "children": [
+   401,
+   402,
+   403,
+   404,
+   405,
+   406,
+   407,
+   408,
+   409,
+   410,
+   411,
+   412
+  ]
+ },
+ {
+  "id": 401,
+  "name": "Contract dispute",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 402,
+  "name": "Settlement negotiation",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 403,
+  "name": "Mediation",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 404,
+  "name": "Conciliation",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 405,
+  "name": "Arbitration",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 406,
+  "name": "Arbitration agreement",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 407,
+  "name": "Adjudication",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 408,
+  "name": "Expert determination",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 409,
+  "name": "Litigation",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 410,
+  "name": "Choice of court agreement",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 411,
+  "name": "Enforcement of judgment",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 412,
+  "name": "Enforcement of arbitral award",
+  "depth": 3,
+  "parent": 400,
+  "children": []
+ },
+ {
+  "id": 413,
+  "name": "International and Trade Contracts",
+  "depth": 2,
+  "parent": 358,
+  "children": [
+   414,
+   415,
+   416,
+   417,
+   418,
+   419,
+   420,
+   421,
+   422,
+   423
+  ]
+ },
+ {
+  "id": 414,
+  "name": "Cross-border contract",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 415,
+  "name": "Choice of law",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 416,
+  "name": "Conflict of laws",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 417,
+  "name": "Sanctions clause",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 418,
+  "name": "Anti-bribery clause",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 419,
+  "name": "Currency clause",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 420,
+  "name": "Payment terms",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 421,
+  "name": "Letter of credit",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 422,
+  "name": "Bill of exchange",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 423,
+  "name": "Export control clause",
+  "depth": 3,
+  "parent": 413,
+  "children": []
+ },
+ {
+  "id": 424,
+  "name": "Contract Management and Risk",
+  "depth": 2,
+  "parent": 358,
+  "children": [
+   425,
+   426,
+   427,
+   428,
+   429,
+   430,
+   431,
+   432,
+   433,
+   434,
+   435,
+   436
+  ]
+ },
+ {
+  "id": 425,
+  "name": "Contract management system",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 426,
+  "name": "Contract register",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 427,
+  "name": "Obligation management",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 428,
+  "name": "Renewal tracking",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 429,
+  "name": "Contract analytics",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 430,
+  "name": "Contract risk assessment",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 431,
+  "name": "Counterparty credit risk",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 432,
+  "name": "Compliance monitoring",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 433,
+  "name": "Records retention",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 434,
+  "name": "E-signature platform",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 435,
+  "name": "Contract templating",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ },
+ {
+  "id": 436,
+  "name": "Contract playbook",
+  "depth": 3,
+  "parent": 424,
+  "children": []
+ }
+]

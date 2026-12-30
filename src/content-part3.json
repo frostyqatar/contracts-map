@@ -1,0 +1,306 @@
+{
+  "155": {
+    "d": "The branch of contract law covering what the parties expressly wrote, what courts imply, how words are read when disputed, and how agreements are signed.",
+    "e": "Priya's 20-page supply contract mixes express clauses, implied terms, interpretation rules and a signature page, showing how this division fits together."
+  },
+  "156": {
+    "d": "The part of a contract made up of statements and promises the parties deliberately chose and set out, as distinct from terms supplied by law.",
+    "e": "In MetroCare's contract with a cleaning firm, the price, the 3-year term and the 48-hour notice promise are all express terms the parties negotiated."
+  },
+  "157": {
+    "d": "A promise or statement a party deliberately puts into the contract, creating a legally enforceable obligation that courts will apply as written.",
+    "e": "Tomas's shoe shop signs a 2-year lease stating the landlord must repaint the shopfront each spring; that clause is an express term."
+  },
+  "158": {
+    "d": "A statement made before a contract is signed that encourages the other side to enter, but is not itself a contractual promise unless included as a term.",
+    "e": "Before signing, Horizon Tours tells a hotel that it books 50 groups a year; that statement is a representation, not a term of the 3-year supply contract."
+  },
+  "159": {
+    "d": "A statement made before signing that stays outside the contract, so if untrue it can ground a misrepresentation claim rather than a breach-of-contract action.",
+    "e": "The seller of a bakery tells Marta the ovens are 5 years old but does not put that in the sale contract; it is a mere representation, later found untrue."
+  },
+  "160": {
+    "d": "In common-law classification, a lesser contract term whose breach entitles the innocent party to damages only, not to terminate the agreement.",
+    "e": "A printer promises 500 brochures on navy paper rather than cream; the colour was a warranty, so the cafe recovers 300 euros but keeps the contract."
+  },
+  "161": {
+    "d": "A fundamental or essential contract term under common-law classification, whose breach lets the innocent party terminate and claim damages for the whole loss.",
+    "e": "A farm agrees to supply organic-only wheat; delivering chemically sprayed grain breaches a condition, so the mill cancels the 12-month contract and claims its losses."
+  },
+  "162": {
+    "d": "In common-law classification, a term neither clearly condition nor warranty, where the remedy depends on how serious the consequences of breach turn out.",
+    "e": "A warehouse promises to keep a client's goods dry; one leak ruins 2,000 euros of stock, and the court treats the promise as innominate, allowing termination."
+  },
+  "163": {
+    "d": "An introductory, non-operative clause in a contract that states the background, purpose or parties' intentions, explaining context without itself creating enforceable obligations.",
+    "e": "The recitals open with 'Brightline Ltd and Kofi sign the deal to expand solar sales into Ghana', stating background, though the binding obligations appear only in clause 2."
+  },
+  "164": {
+    "d": "A clause that actually creates, changes or extinguishes the parties' rights and duties, as opposed to background recitals or explanatory wording.",
+    "e": "Clause 4 of the contract, saying the buyer must pay 18,000 euros within 30 days, is the operative provision creating the payment duty."
+  },
+  "165": {
+    "d": "The technique of making another document part of a contract by citing it, so its terms become binding without being reprinted in full.",
+    "e": "Dara's building contract refers to a 40-page industry code without copying it, so the code's rules bind both sides through incorporation by reference."
+  },
+  "166": {
+    "d": "A clause stating the written contract is the complete deal, so pre-contract statements cannot easily be relied on as terms or as grounds to challenge validity.",
+    "e": "The signed contract says it supersedes all earlier talks; when the buyer complains about a promised 15-day delivery, the entire agreement clause blocks that claim."
+  },
+  "167": {
+    "d": "A clause ranking the contract's documents so that, where they conflict, the top-ranked document overrides the others.",
+    "e": "The contract lists the signed terms first, then the service levels, then the schedules; where two clash, this order of precedence makes the clause 8 warranty prevail."
+  },
+  "168": {
+    "d": "Supporting documents attached to the end of a contract that show detailed specifications, prices or timetables, given legal force by being incorporated into the main agreement.",
+    "e": "A software deal runs to a 4-page main agreement plus Schedule 2, which lists every feature and fee, and Annex A, which sets out the 90-day timeline."
+  },
+  "169": {
+    "d": "The area of contract law deciding which unstated obligations courts, statutes or trade custom add to an agreement, and what conditions must be met.",
+    "e": "Neither Sana's 2025 employment contract nor her job offer mentions safety training, yet implied terms from statute fill that gap and show what this section covers."
+  },
+  "170": {
+    "d": "An obligation not written in the contract but added by law, by trade custom or to make the agreement work as the parties must have intended.",
+    "e": "CleanCo's 6-month cleaning contract for the Leeds office never says the site must be open, yet an implied term lets CleanCo leave when the doors stay locked."
+  },
+  "171": {
+    "d": "In common-law systems, a term a court reads into one particular contract to reflect what these specific parties would obviously have agreed, given their context.",
+    "e": "Yusuf rents a lock-up with no clause about keys; the court implies in fact that he gets one, since without it his 20 crates cannot be stored."
+  },
+  "172": {
+    "d": "A standard term that the law treats as present in every contract of a certain type, regardless of what the particular parties intended or wrote.",
+    "e": "Fatima's lease of a 12-storey building says nothing about the shared staircase, yet an implied term in law puts its upkeep on the landlord for every lease of this type."
+  },
+  "173": {
+    "d": "An obligation treated as part of the contract because it is a well-known, certain and reasonable practice in the particular trade, market or locality concerned.",
+    "e": "In the Glasgow wool trade, buyers always pay for shearing-day costs; a 12-bale contract that stays silent still includes that custom as an implied term."
+  },
+  "174": {
+    "d": "A right or duty that legislation automatically writes into certain contracts, such as consumer sales, unless the parties validly exclude it.",
+    "e": "A shop sells Nadia a 400-euro laptop; even with no written promise, a statute implies that it must be of satisfactory quality, letting her reject it after 3 weeks."
+  },
+  "175": {
+    "d": "In common-law systems, the test of whether reading a term into the deal is necessary to make it work as a business transaction, not merely reasonable.",
+    "e": "Without a right to dock at a wharf, a 2-year shipping deal cannot work, so the court uses the business efficacy test to imply access for the vessel."
+  },
+  "176": {
+    "d": "A common-law test asking whether a meddling outsider pointing out the gap would be told 'of course' because both parties clearly assumed the missing point went without saying.",
+    "e": "If a stranger asked Rafiq whether the seller must hand over the 6 spare parts, both sides would have answered 'of course', satisfying the officious bystander test."
+  },
+  "177": {
+    "d": "The threshold that an implied term must be necessary, not just desirable or reasonable, before a court will add it to an agreement.",
+    "e": "A court refuses to imply a 24-hour helpdesk into a software contract because, although sensible, it was not needed, failing the necessity test."
+  },
+  "178": {
+    "d": "Default guarantees that sales and consumer laws automatically add to many contracts, covering matters like satisfactory quality, fitness for purpose and the seller's right to sell.",
+    "e": "Kofi buys a 900-euro drill from a hardware shop; standard implied warranties promise it is of satisfactory quality and the shop owns it, so he claims on day 2."
+  },
+  "179": {
+    "d": "The area of contract law governing how courts decide what the words of a disputed agreement mean, and which rules guide that reading.",
+    "e": "When two firms argue over whether a 60-day payment term goes live at once, the rules of this section determine how the phrase is read."
+  },
+  "180": {
+    "d": "The process of working out the objective meaning a written contract conveys to a reasonable reader knowing its background, so its terms can be applied to a dispute.",
+    "e": "When a delivery date is written as 'week 10', the parties disagree whether it means a fixed Friday or a 10-week target, so contract interpretation decides which meaning applies."
+  },
+  "181": {
+    "d": "An interpretive approach that gives words their plain dictionary meaning, even if that produces a harsh or commercially unwelcome result for one side.",
+    "e": "A clause lets either side cancel 'on 30 days' notice'; under literal interpretation it requires 30 days, not the 10 days the factory had hoped."
+  },
+  "182": {
+    "d": "An interpretive approach that reads words in line with the overall aim or purpose the contract was meant to achieve, rather than in isolation.",
+    "e": "A 2-year maintenance deal aims to keep a ferry running; reading 'monthly checks' purposively, the court requires a check before the first 30 days, not after 6 months."
+  },
+  "183": {
+    "d": "Reading disputed words together with the whole contract, surrounding clauses and the factual background both parties knew about when they signed.",
+    "e": "The phrase 'the works' in a building contract is ambiguous alone, but contextual interpretation, reading the 14 nearby clauses about foundations, shows it means the whole garage."
+  },
+  "184": {
+    "d": "The principle that contracts between businesses should be read in the way a sensible commercial person would understand them, rather than to reach a formal absurd result.",
+    "e": "A shipping contract allows payment in 'currency of the cargo'; commercial common sense shows the parties meant US dollars, not 40 tonnes of coffee beans, as the 5 invoices show."
+  },
+  "185": {
+    "d": "The interpretive rule that unclear wording is read against the party who drafted it, because that party could have expressed its meaning more clearly.",
+    "e": "An insurer writes a clause excluding 'water damage'; when flood loss arises, contra proferentem reads the ambiguity against the insurer, which must pay the 7,500-euro claim."
+  },
+  "186": {
+    "d": "A construction canon meaning that general words following a list of specific items cover only things of the same kind as those listed.",
+    "e": "The lease bans 'cars, vans, motorcycles or other vehicles'; under ejusdem generis the general phrase does not catch an 8-metre boat, because the listed items are all road vehicles."
+  },
+  "187": {
+    "d": "A construction canon suggesting that listing specific items implies others were deliberately left out, though the inference is weaker in modern practice.",
+    "e": "A contract lists only 'Tuesday and Thursday' as collection days; expressio unius suggests Friday was deliberately excluded, so a client wanting a 5-day service has no claim."
+  },
+  "188": {
+    "d": "The everyday, natural sense of a word as an ordinary reader would understand it, taken in its contractual context rather than in a technical sense.",
+    "e": "A policy covers loss of 'baggage' on a ferry; ordinary meaning gives the word its usual travel sense, so a 1,200-euro tool kit in the car boot is not covered."
+  },
+  "189": {
+    "d": "The full set of background facts and circumstances known to both parties at signing, against which a court interprets the contract's wording.",
+    "e": "The matrix of fact includes the 3 emails about a salmonella scare in the 2024 harvest, so the word 'defective' in the grain contract is read with that history."
+  },
+  "190": {
+    "d": "A common-law rule limiting use of evidence outside the final written document to vary or add to its terms when it is intended as the complete agreement.",
+    "e": "Under the parol evidence rule, the buyer of a shop cannot rely on a 2023 phone call promising a 5-year rent freeze, because the signed lease alone governs."
+  },
+  "191": {
+    "d": "When contract wording carries two or more reasonable meanings in context, opening the door to interpretive aids and possibly a construction read against the drafter.",
+    "e": "A supply contract says delivery within '7 working days of approval'; whether approval means test completion or invoice payment is an ambiguity worth a 2,000-euro dispute."
+  },
+  "192": {
+    "d": "The area of contract law and drafting covering the standard clauses that allocate risk, cap liability, handle crises and choose which courts or tribunals decide disputes.",
+    "e": "Talia's 12-page distribution agreement spends 4 pages on boilerplate, covering liability caps, force majeure, notices and which court hears disputes."
+  },
+  "193": {
+    "d": "A standard, often reused provision dealing with housekeeping matters like notices, governing law or entire agreement, rather than the main commercial bargain.",
+    "e": "Almost every B2B contract contains a clause saying notices must be sent by recorded post to the registered office; it is unglamorous boilerplate but decides when a 30-day deadline starts."
+  },
+  "194": {
+    "d": "A term that removes or restricts one party's liability for loss or breach that would otherwise be its legal responsibility.",
+    "e": "A ferry operator's ticket terms exclude liability for missed connections, so when Priya misses a wedding after a 2-hour delay, the operator owes her nothing."
+  },
+  "195": {
+    "d": "A term that caps the amount a party can be ordered to pay, or excludes certain kinds of loss, without removing all responsibility.",
+    "e": "The software licence caps the vendor's total liability at the 12,000 euros paid in fees, so a hospital whose records go down cannot recover its 90,000-euro loss."
+  },
+  "196": {
+    "d": "A term fixing a sum payable on breach that is a genuine pre-estimate of the loss likely to result, avoiding the need to prove damage later.",
+    "e": "A construction contract requires the builder to pay 500 euros for each week of delay, a figure both sides calculated from the client's 2,000-euro weekly rent."
+  },
+  "197": {
+    "d": "A clause imposing a punitive or excessive sum on breach that does not reflect the likely loss, and is therefore unenforceable in many legal systems.",
+    "e": "A gym charges a customer who quits a 12-month plan an immediate 2,000-euro fee, vastly above the 30-euro monthly loss; the court strikes it down as a penalty clause."
+  },
+  "198": {
+    "d": "A clause excusing or suspending performance when unforeseen events beyond a party's control, such as natural disasters or war, make performance impossible or impracticable.",
+    "e": "A 3-week heatwave closes the only road to a mine; the force majeure clause pauses the supplier's delivery duty for 14 days without liability for the missed shipment."
+  },
+  "199": {
+    "d": "A clause letting parties renegotiate or adjust the deal when unexpected events make performance drastically more expensive or onerous, though still possible.",
+    "e": "After a 40% jump in steel prices, the builder invokes the hardship clause to ask for a 15% price rise, rather than halting work as an impossibility would allow."
+  },
+  "200": {
+    "d": "A clause choosing which country's legal system will interpret and govern the contract, distinct from which court or tribunal will hear disputes.",
+    "e": "A German machinery maker and a Kenyan buyer agree that English law governs their 250,000-euro contract, so a dispute over delivery is decided under English contract rules."
+  },
+  "201": {
+    "d": "A clause choosing which court, and in which country, hears disputes, or giving one side the exclusive right to sue in its home courts.",
+    "e": "The supply contract gives the courts of Singapore exclusive jurisdiction, so when a Paris buyer refuses to pay 80,000 euros, the seller must sue in Singapore."
+  },
+  "202": {
+    "d": "A clause sending disputes to a private tribunal of arbitrators rather than a public court, usually with a final and binding award.",
+    "e": "Their franchise agreement sends any dispute to a single arbitrator in Stockholm, so when a 60,000-euro fee row breaks out, neither side can first go to court."
+  },
+  "203": {
+    "d": "A clause prescribing how formal communications under the contract must be delivered, to what address, and when they count as received.",
+    "e": "The contract requires notices by registered post to the legal department, so an email sent at 9pm on 12 June cancelling the lease does not count under the notices clause."
+  },
+  "204": {
+    "d": "A clause stating that if one provision is held invalid, the rest of the contract continues in force as if that provision were removed.",
+    "e": "When a court voids a non-compete ban covering 5 years as unreasonable, the severability clause keeps the rest of the 20,000-euro consultancy contract alive and enforceable."
+  },
+  "205": {
+    "d": "A clause setting out the only way the contract may be changed, usually a written document signed by both parties, so informal promises do not alter it.",
+    "e": "The agreement says changes need a signed writing; when a sales rep agrees by phone to cut the fee by 2,000 euros, the variation clause makes that promise ineffective."
+  },
+  "206": {
+    "d": "A clause providing that a party's failure to enforce a right once does not waive it, and that any waiver must be written.",
+    "e": "A tenant pays March rent 9 days late and the landlord says nothing; the waiver clause stops that silence waiving the right to object when April rent is late too."
+  },
+  "207": {
+    "d": "A clause making deadlines strict, so missing the stated date is treated as a serious breach letting the other side terminate, not merely claim damages.",
+    "e": "The freight contract makes 31 August 'of the essence'; when the shipment arrives on 2 September, the buyer can reject the goods and cancel the 40,000-euro deal."
+  },
+  "208": {
+    "d": "The practical area covering how contracts are planned, written clearly, negotiated between sides, reviewed, approved by the right people and tracked through versions.",
+    "e": "From Priya's first draft to the signed 24-page lease, this section follows the 6 rounds of edits, legal review and sign-off that shaped the deal."
+  },
+  "209": {
+    "d": "The craft of writing a contract so its rights, duties and risks are clear, complete, enforceable and match what the parties actually agreed.",
+    "e": "A lawyer turns a 4-hour meeting into a 10-page distribution contract, setting out prices, territory, termination and risk so no clause is left unclear."
+  },
+  "210": {
+    "d": "Writing contracts in short, clear everyday sentences and layout so non-lawyers can understand their obligations, rather than in dense, archaic legalese.",
+    "e": "Instead of 'hereinafter the party of the first part', the revised 8-page loan agreement says 'the lender' and 'the borrower', so Kofi understands exactly what he must repay."
+  },
+  "211": {
+    "d": "A word or phrase given a specific, fixed meaning in the contract's definitions section, so it is read consistently wherever capitalised throughout.",
+    "e": "The contract defines 'Business Day' as any day except Saturday, Sunday or a public holiday, so a 5-Business-Day payment deadline skips the weekend and lands on Friday 14 May."
+  },
+  "212": {
+    "d": "The back-and-forth process by which two or more parties discuss terms, trade concessions and reach an agreement they can each accept.",
+    "e": "Amara wants 90-day payment terms and her supplier wants 30; after 3 calls they settle on 45 days and a 2% discount, closing the negotiation."
+  },
+  "213": {
+    "d": "A marked-up version of a draft contract showing proposed additions, deletions and edits, usually tracked in revision mode for the other side to review.",
+    "e": "The supplier returns the 12-page draft with 38 tracked insertions and 9 deletions in red, so the redline flags exactly where prices were raised."
+  },
+  "214": {
+    "d": "The investigation one party makes into a target's finances, contracts, assets and liabilities before a deal, to check facts and spot hidden risks.",
+    "e": "Before buying a family bakery for 300,000 euros, the investor checks 6 years of tax records and finds 2 overdue supplier debts during due diligence."
+  },
+  "215": {
+    "d": "The systematic check of a draft or signed contract for legal accuracy, commercial balance, missing protections, internal policy compliance and consistency before approval.",
+    "e": "In-house counsel reads the proposed 5-year software licence and flags 4 issues, including an uncapped liability and no exit date, during contract review."
+  },
+  "216": {
+    "d": "A stored, curated collection of approved and alternative contract clauses with notes on risk, so drafters reuse tested wording instead of writing afresh.",
+    "e": "Instead of drafting a new termination clause, the lawyer opens the firm's clause library and picks the approved version allowing convenience termination on 60 days' notice."
+  },
+  "217": {
+    "d": "A prepared guide telling a team which terms matter, what fallback positions to offer, and when to walk away from a deal.",
+    "e": "Before the meeting, the sales team checks its negotiation playbook: accept 60-day payment, drop to 45 only with a 3% price rise, and never allow uncapped liability."
+  },
+  "218": {
+    "d": "The defined sequence of checks and sign-offs, at set spending limits, a contract must pass before it can be signed or sent to the other side.",
+    "e": "A 150,000-euro purchase order goes to the legal team, then the finance director, then the chief executive, before the portal releases it through the approval workflow."
+  },
+  "219": {
+    "d": "The practice of numbering, dating and tracking each draft of a contract so the parties always know which version is the latest agreed text.",
+    "e": "Draft 1.0 went out on 3 March, draft 2.0 on 11 March and final 3.0 on 19 March; version control stops the clerk signing the outdated first one."
+  },
+  "220": {
+    "d": "The legal power of a person to bind an organisation by signing, whether as director, under a board resolution or through a written power of attorney.",
+    "e": "A junior sales manager signs a 500,000-euro supply deal without board approval, and the company later argues he lacked signing authority, so the contract's validity is disputed."
+  },
+  "221": {
+    "d": "The area covering the formal steps that turn agreed words into a binding contract, including signatures, witnesses, notaries, counterparts and the date it takes effect.",
+    "e": "A 2026 merger closes only after 2 directors sign, a notary certifies the deed and both counterparts are swapped, illustrating this section's formal steps."
+  },
+  "222": {
+    "d": "A person's written or electronic mark showing they adopt and agree to the contract, which usually evidences intention to be legally bound.",
+    "e": "At the bottom of a 6-page consultancy agreement, Nadia writes her name beside the date 4 May, and that signature binds her company to the deal."
+  },
+  "223": {
+    "d": "A signature created digitally, such as a typed name, scanned image or click-to-sign, generally valid under modern e-commerce laws when intent and consent can be shown.",
+    "e": "From his flat in Lagos, Emeka clicks 'sign' on the 18-page lease and the platform records a timestamp, producing an electronic signature valid under Nigeria's e-commerce law."
+  },
+  "224": {
+    "d": "A traditional signature made by hand with a pen on a physical paper document, still required for some deeds, wills and land transfers.",
+    "e": "The bank insists that both directors sign the 2,000,000-euro mortgage deed in wet ink, so they meet in person on 9 January with a blue pen."
+  },
+  "225": {
+    "d": "A third person who watches a signatory sign a document and then signs too, proving the signature is genuine; required for deeds and some other formal documents.",
+    "e": "Two neighbours watch Grace sign her 1-page will at the kitchen table and add their own names beside her 14 February signature, acting as witnesses."
+  },
+  "226": {
+    "d": "The process where a public officer, usually a notary, verifies identity, witnesses a signature and stamps a certificate, giving the document strong authenticity in many countries.",
+    "e": "Before the Milan property sale, lawyer Bianchi checks Sven's passport and stamps the 20-page deed, so notarisation makes the transfer valid under Italian law."
+  },
+  "227": {
+    "d": "A legal document authorising one person to act or sign on another's behalf, for a set scope and often a time limit.",
+    "e": "A shop owner who is in hospital signs a power of attorney letting her daughter sign the 3-year lease and collect the 5,000-euro insurance payout."
+  },
+  "228": {
+    "d": "One of several identical copies of the same contract that different parties sign separately; read together, they form a single binding agreement.",
+    "e": "The London supplier signs its copy on 5 May and the Dubai buyer signs another on 8 May; the counterparts are then exchanged, forming one contract."
+  },
+  "229": {
+    "d": "The section at the end of a contract containing the signature lines, names, titles and date fields where each party signs.",
+    "e": "The execution block on page 14 lists two signatories for the buyer, one for the seller, and a box for the date, so every signer knows exactly where to sign."
+  },
+  "230": {
+    "d": "The date a contract becomes legally binding, which may be when it is signed, a later date named in the contract, or when a condition is met.",
+    "e": "Kofi signs the lease on 20 December, but clause 3 says it takes effect on 1 January, so the effective date leaves a 12-day gap before rent starts."
+  }
+}

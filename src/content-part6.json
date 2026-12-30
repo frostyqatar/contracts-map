@@ -1,0 +1,318 @@
+{
+  "358": {
+    "d": "The rules and routines that govern how businesses draft, negotiate, manage and enforce contracts, from standard commercial deal types to dispute resolution and risk control.",
+    "e": "A furniture retailer in Leeds uses this area of law to structure its supplier contract, settle a delivery dispute and track 140 renewal dates each year."
+  },
+  "359": {
+    "d": "The main families of business agreement, each shaped by what is supplied, who takes title or risk, and how the supplier earns its money.",
+    "e": "Before signing a 5-year logistics deal, Aisha compares three contract types: distribution, agency and a service agreement, to see who takes the stock risk."
+  },
+  "360": {
+    "d": "A contract under which a seller transfers ownership of goods to a buyer for a price, governed by statutory rules on quality, title and delivery.",
+    "e": "Kwame buys 300 litres of olive oil from a Valencia producer under a sale of goods contract; the oil arrives rancid and he rejects it as not of satisfactory quality."
+  },
+  "361": {
+    "d": "An agreement where one party provides work, skill or effort rather than goods, and promises to perform with reasonable care and to an agreed standard.",
+    "e": "Ravi, a Bangalore dentist, signs a 12-month supply of services contract with a cleaning company that must clean his clinic six nights a week to a set checklist."
+  },
+  "362": {
+    "d": "A contract appointing a reseller that buys products from the supplier and sells them in its own name, taking ownership, credit risk and profit margin.",
+    "e": "Tunde's Lagos electronics distributor buys 500 power banks outright from a Shenzhen manufacturer at 12 dollars each and resells them to local shops at 19 dollars."
+  },
+  "363": {
+    "d": "A contract licensing a franchisee to run a business under the franchisor's brand and proven system, in return for fees, royalties and compliance with standards.",
+    "e": "Mireille pays a 30,000-euro franchise fee to open a bakery in Lyon under a national brand, following its recipes and paying 6 percent of monthly sales as royalties."
+  },
+  "364": {
+    "d": "A contract where an agent arranges deals or signs contracts on a principal's behalf without ever buying stock, earning commission while the principal stays the seller.",
+    "e": "Sofia, an agent in Milan, sells 40 machine tools a year for a Stuttgart manufacturer, earns 8 percent commission on each order and never takes ownership of the machinery."
+  },
+  "365": {
+    "d": "A contract granting permission to use intellectual property, such as a patent, trademark or software, on defined terms while the owner keeps ownership.",
+    "e": "A Cape Town clothing brand licenses its logo to a sock factory in Durban for five years at 4 percent of wholesale revenue, retaining full ownership of the trademark."
+  },
+  "366": {
+    "d": "A contract giving a tenant the right to use an asset, usually property or equipment, for an agreed rent and period while the owner keeps ownership.",
+    "e": "Wei leases a 220-square-metre warehouse in Kaohsiung for three years at 60,000 Taiwan dollars a month, returning it in original condition at the end."
+  },
+  "367": {
+    "d": "A contract under which a lender advances money to a borrower, who must repay the principal with interest by agreed dates.",
+    "e": "A Cusco bakery borrows 25,000 soles from a local credit union for 18 months at 11 percent annual interest, repaying in equal monthly instalments."
+  },
+  "368": {
+    "d": "A promise by a third party, often called a surety, to answer for another's debt or default if that party fails to pay or perform.",
+    "e": "When her son's startup in Accra borrows 40,000 cedis, Auntie Efua signs a guarantee promising the bank she will pay if the company defaults."
+  },
+  "369": {
+    "d": "An agreement for building, engineering or infrastructure works that sets the price, design responsibility, completion dates, payment stages and remedies for delay.",
+    "e": "Gulf Builders signs a 14-month contract to construct a 9 million-dirham school in Doha, with 5 percent retention held until a defects period ends."
+  },
+  "370": {
+    "d": "A contract for professional advice or expertise rather than goods, defining the scope of work, deliverables, fees and limits on the adviser's liability.",
+    "e": "Lena, a Berlin supply-chain consultant, agrees to review a clinic's stockroom for a fixed fee of 9,000 euros and deliver a 20-page report by 30 June."
+  },
+  "371": {
+    "d": "A contract granting the right to install and use software under stated limits, often for a one-off fee or recurring subscription, without transferring ownership of the code.",
+    "e": "Arjun pays 450 dollars once for a perpetual licence to install a design program on 3 office computers in Pune, and the publisher keeps the source code."
+  },
+  "372": {
+    "d": "A software as a service agreement is a subscription contract giving a customer ongoing access to software hosted by the provider in the cloud, not a permanent copy.",
+    "e": "Rivera Logistics in Bogota pays 2,400 dollars a year to use a cloud payroll platform for 65 staff, with access ending when the 12-month term finishes."
+  },
+  "373": {
+    "d": "A contract under which two or more businesses pool resources and share control, profits and risks of a single project or new company without fully merging.",
+    "e": "A Munich carmaker and a battery firm in Osaka form a joint venture company, each owning 50 percent, to build a factory together in 2027."
+  },
+  "374": {
+    "d": "A contract setting out how two or more partners own a business, share profits and decisions, and handle liabilities, with default partnership law filling gaps.",
+    "e": "Dermot and Priya sign a partnership agreement for their Dublin bicycle-repair shop, splitting profits 60 to 40 and requiring both to approve any spend above 1,000 euros."
+  },
+  "375": {
+    "d": "The body of contract rules and practices that protects individuals buying for personal use from unfair or unclear pre-written terms, and sets withdrawal and quality rights.",
+    "e": "A shopper in Cork relies on these rules to return an online kettle within 14 days and get a refund when it faults in week three."
+  },
+  "376": {
+    "d": "An agreement between a trader acting in business and a consumer acting for personal, family or household purposes, which attracts extra mandatory protections.",
+    "e": "Lukas signs up in Vienna for a 24-euro monthly gym membership as an ordinary customer, so the consumer contract gives him extra protection against a harsh termination clause."
+  },
+  "377": {
+    "d": "A pre-written agreement drafted by one party for many similar deals, offered to the other side on a take-it-or-leave-it basis with little room to negotiate.",
+    "e": "Hiroshi clicks accept on a mobile carrier's 12-page standard form contract in Tokyo, with no power to alter the 10-gigabyte data cap or the early-cancellation charge."
+  },
+  "378": {
+    "d": "The legal rules that let courts or regulators strike down or refuse to enforce contractual terms that are seriously one-sided, especially in consumer and small-business deals.",
+    "e": "Australia's unfair contract terms rules let a court strike out a clause in a Canberra gym's standard membership contract that let the owner vary fees at will for 900 members."
+  },
+  "379": {
+    "d": "A single clause that causes a significant imbalance in the parties' rights, is not reasonably necessary to protect the drafter, and would cause detriment if applied.",
+    "e": "A clause letting a Nairobi parking company clamp and tow a customer's car without warning and charge 15,000 shillings is challenged as an unfair term."
+  },
+  "380": {
+    "d": "The duty on a business to write its standard terms in plain, legible language so that a consumer can understand and weigh each clause before agreeing.",
+    "e": "A Rotterdam telecoms firm rewrites its clauses in plain Dutch and larger font after 2,300 customers complain the 8-point grey text on its late-fee rule was illegible."
+  },
+  "381": {
+    "d": "A consumer's legal right to cancel a distance or off-premises purchase within a set period, usually 14 days, without giving a reason or paying a penalty.",
+    "e": "Yusuf orders a 320-euro coat online from a Madrid shop on 4 March, then emails on 9 March to exercise his right of withdrawal for a full refund."
+  },
+  "382": {
+    "d": "A short window after signing a contract, or when goods arrive, during which a consumer, or sometimes a small business, may walk away without penalty.",
+    "e": "The Olsens sign a 3-year solar-panel finance deal with a door-to-door seller in Bergen and cancel on day 9, inside the 14-day cooling-off period."
+  },
+  "383": {
+    "d": "A consumer contract agreed without the trader and buyer meeting face to face, typically online, by phone or by mail order, which carries extra pre-contract information duties.",
+    "e": "From her kitchen in Krakow, Zofia buys a 540-zloty vacuum cleaner over the telephone and must receive order details, delivery dates and withdrawal rights confirmed in writing."
+  },
+  "384": {
+    "d": "A non-excludable statutory right ensuring goods or services meet quality, fitness and description standards, allowing a remedy such as repair, replacement or refund regardless of any warranty.",
+    "e": "Erin's 410-dollar laptop stops charging 5 months after purchase in Brisbane, so the consumer guarantee entitles her to a free repair despite the seller's 3-month warranty."
+  },
+  "385": {
+    "d": "The set of pre-written clauses a business attaches to its deals, covering matters such as payment, delivery, risk and liability, usually appearing on a website or order form.",
+    "e": "Orders Nadia places with a Cape Town spice supplier incorporate its 6-page standard terms and conditions, including 30-day payment and title passing only on payment."
+  },
+  "386": {
+    "d": "The recurring clauses drafted into commercial agreements to allocate risk and set performance expectations, covering secrecy, competition, payment, delivery, service levels and inspection rights.",
+    "e": "When a Vienna engineering firm negotiates a 7 million-euro supply deal, its lawyer reviews 14 clauses from this family, from exclusivity and delivery terms to audit rights and service credits."
+  },
+  "387": {
+    "d": "A standalone contract in which one or both parties promise to keep designated confidential information secret and use it only for an agreed purpose.",
+    "e": "Before discussing a possible takeover, Priyanka and a Manchester battery startup sign a two-year non-disclosure agreement covering test data and 40 pages of financial projections."
+  },
+  "388": {
+    "d": "A clause inside a wider contract requiring a party to protect secret information received during the deal and not to reveal it to outsiders for a set number of years.",
+    "e": "Section 14 of a 5-year catering contract requires Fareeda's kitchen staff in Cairo to keep a hotel's 12 signature recipes and guest list private during and after the deal."
+  },
+  "389": {
+    "d": "A clause barring a party, often a departing employee or selling owner, from competing with the other side for a limited time, area and activity.",
+    "e": "After selling his bakery chain in Leeds for 2.4 million pounds, Tomasz accepts a non-compete clause banning him from running a competing bakery within 20 miles for three years."
+  },
+  "390": {
+    "d": "A clause stopping a party, typically a former employee or contractor, from poaching the other side's staff, clients or suppliers for a set period.",
+    "e": "For 12 months after leaving a Cape Town software firm, Amina is barred from soliciting its 35 clients or four engineers to join her new employer."
+  },
+  "391": {
+    "d": "A clause requiring one party to deal only with the other, or giving one party sole rights to distribute or supply a product, limiting competition for the benefit of both.",
+    "e": "A Nairobi beverage maker grants a single distributor exclusive rights to sell its juices across Kenya for 3 years, so the maker cannot appoint a rival distributor in Mombasa."
+  },
+  "392": {
+    "d": "A clause promising a buyer that it will receive terms at least as favourable as those given to any other customer, common in supply and platform deals.",
+    "e": "A Warsaw hotel chain's supply contract guarantees its 22-property group a milk price no higher than the dairy charges any other buyer, refunding the gap within 30 days."
+  },
+  "393": {
+    "d": "A clause committing a buyer, often a distributor or reseller, to buy at least a set quantity or value of goods over a defined period, or face shortfall penalties.",
+    "e": "A Dubai distributor must order at least 8,000 units of air-fryers from its supplier each year, or pay the shortfall at the discounted contract price when the annual review comes."
+  },
+  "394": {
+    "d": "A contract or schedule that defines the service level a provider must meet, how it is measured and the remedies for missing it.",
+    "e": "A cloud provider promises 99.9 percent monthly uptime to a 400-user logistics firm and grants a 10 percent fee credit if downtime exceeds 44 minutes."
+  },
+  "395": {
+    "d": "A financial remedy, usually a percentage of the monthly fee, that a customer receives from a service provider when agreed service levels are missed.",
+    "e": "When its payment platform is down for 3 hours in one month, a Montreal retailer claims a 15 percent service credit on its 1,200-dollar monthly bill, paid off next invoice."
+  },
+  "396": {
+    "d": "A clause under which the seller keeps legal ownership of goods until the buyer has paid in full, allowing the seller to reclaim them on insolvency.",
+    "e": "A Rotterdam timber merchant sells 60,000 euros of oak planks under a retention of title clause and reclaims the unpaid stock when the buyer becomes insolvent."
+  },
+  "397": {
+    "d": "Standard international delivery rules published by the International Chamber of Commerce that allocate costs, risk and customs duties between buyer and seller in named three-letter codes.",
+    "e": "Under CIF, a Ho Chi Minh City exporter pays freight and insurance to Hamburg, yet its German buyer bears the risk once the 1,200 cartons are loaded on board."
+  },
+  "398": {
+    "d": "A clause allowing or requiring the contract price to rise during a long-term deal, usually tied to published indices, raw material costs or currency movements.",
+    "e": "A 4-year steel supply contract in Antwerp raises its price each January by the change in a published iron-ore index, adding 7 percent in year two."
+  },
+  "399": {
+    "d": "A clause allowing one party, or its accountant, to inspect the other's records, books or premises to verify compliance, charges or performance under the contract.",
+    "e": "Alicia's pharmacy group uses its audit right to send an accountant into a Lisbon billing vendor's office and finds 1,800 euros of duplicated charges from the past year."
+  },
+  "400": {
+    "d": "The methods and procedures parties use to resolve disagreements about a contract, from informal talks and mediation to arbitration, expert determination and court proceedings.",
+    "e": "When a 300,000-euro warehouse bill is disputed in Rotterdam, the parties work through this field's options and pick arbitration over a two-year court case."
+  },
+  "401": {
+    "d": "A disagreement between contracting parties about the meaning, performance, breach or termination of their agreement, which may lead to a claim for damages or other relief.",
+    "e": "A Lusaka miller refuses to pay for 40 tonnes of maize it says arrived with excess moisture, sparking a contract dispute over who bears the drying cost."
+  },
+  "402": {
+    "d": "The process where parties in a dispute talk directly, usually through lawyers or managers, to reach a mutually acceptable compromise agreement without a third-party decision-maker.",
+    "e": "After a missed shipment costs a Pretoria retailer 18,000 rand in lost sales, its manager and the carrier's manager settle by direct negotiation for 11,000 rand within two weeks."
+  },
+  "403": {
+    "d": "A structured negotiation in which a neutral third party helps disputants find their own settlement, without imposing a decision or outcome on them.",
+    "e": "A Toronto condo board and a boiler installer dispute 90,000 dollars of repair costs; a trained mediator meets both sides for one day and they sign a 62,000-dollar settlement."
+  },
+  "404": {
+    "d": "A voluntary process in which a neutral conciliator helps parties settle a dispute and may propose solutions or speak to each side separately, unlike binding arbitration.",
+    "e": "Under a 20,000-euro equipment lease dispute in Accra, a conciliator shuttles between the parties with two settlement proposals until the lessee agrees to pay 14,000 euros over six months."
+  },
+  "405": {
+    "d": "A private, binding procedure in which one or more arbitrators chosen by the parties decide a dispute and issue an award enforceable like a court judgment.",
+    "e": "A Singapore shipping company and a Greek buyer refer their 4 million-dollar cargo claim to three arbitrators in London, whose binding award both sides must honour."
+  },
+  "406": {
+    "d": "A contract or clause in which parties agree in writing to submit existing or future disputes to arbitration rather than to a court.",
+    "e": "A clause in a Lagos bank's 2-year software contract sends any dispute to arbitration in London, so when a bug appears the bank cannot sue in court."
+  },
+  "407": {
+    "d": "A fast statutory or contractual procedure, common in construction, where an independent adjudicator decides a dispute within weeks and the decision binds temporarily until arbitration or litigation.",
+    "e": "A Birmingham contractor unpaid 210,000 pounds for cladding refers the claim to adjudication; the adjudicator orders payment within 28 days and the school trust must honour it now."
+  },
+  "408": {
+    "d": "A procedure where the parties appoint an independent expert with relevant technical or financial skill to decide a specific question, whose decision binds them finally.",
+    "e": "Two shareholders in a Nairobi logistics firm cannot agree whether its shares are worth 3.2 million shillings, so they appoint a chartered valuer whose expert determination is final."
+  },
+  "409": {
+    "d": "The formal resolution of a dispute through a public court or tribunal process, where the judge or jury applies the law and issues a binding judgment.",
+    "e": "After two years of failed talks, a Valencia tile maker sues a French buyer in the Commercial Court for 480,000 euros and obtains judgment after a five-day trial."
+  },
+  "410": {
+    "d": "A clause in which parties designate which country's courts will hear disputes and often state that those courts have exclusive jurisdiction, affecting where a claim can be brought.",
+    "e": "A Hanover machinery buyer and a Seoul seller agree that only Singapore's courts may hear disputes under their 2 million-euro deal, so the seller asks Frankfurt to dismiss the claim."
+  },
+  "411": {
+    "d": "The legal steps a winning party takes to turn a court judgment into actual recovery, such as seizing assets, freezing bank accounts or garnishing wages.",
+    "e": "After winning a 75,000-pound judgment in London against a debtor who ignores it, Mira's firm applies to freeze the debtor's bank account and recover the money."
+  },
+  "412": {
+    "d": "The process of compelling a losing party to honour an arbitration award, usually by asking a court to recognise it, often under the New York Convention's 170-plus member states.",
+    "e": "A Geneva commodities trader wins a 2.3 million-dollar award against a Dubai buyer, and a German court recognises and enforces it within 4 months under the New York Convention."
+  },
+  "413": {
+    "d": "The rules and clauses that make agreements work across borders, covering governing law, payment security, delivery risk, currency exposure and compliance with sanctions and export controls.",
+    "e": "When a Mombasa tea exporter signs a 1.2 million-dollar annual deal with a Rotterdam buyer, this area of practice supplies the payment, delivery and governing-law terms."
+  },
+  "414": {
+    "d": "An agreement where at least one party, place of performance or payment sits in a different country, requiring careful choices about law, language, currency and dispute forum.",
+    "e": "A Porto tile maker sells 3 containers of tiles monthly to a New Jersey buyer under a contract in English, priced in dollars and governed by New York law."
+  },
+  "415": {
+    "d": "A clause choosing which country's or state's legal system governs the contract, deciding how its terms are interpreted and which default rules apply.",
+    "e": "For 600,000 euros of yearly fabric supplies, a Hanoi garment factory and a Milan fashion house choose Vietnamese law as their governing choice of law, though delivery is in Italy."
+  },
+  "416": {
+    "d": "The body of rules that a court uses to decide which country's law applies and whether it has jurisdiction when a dispute touches several legal systems.",
+    "e": "A Singapore judge hears a claim between a Malaysian buyer and a Thai seller, then uses conflict of laws rules to decide which national law governs the 90,000-dollar deal."
+  },
+  "417": {
+    "d": "A clause committing the parties to comply with economic or trade sanctions, allowing suspension or termination if a party becomes sanctioned or a deal breaches restrictions.",
+    "e": "When the United States sanctions a Dubai trading firm, a Munich supplier invokes the sanctions clause to suspend 16 shipments worth 240,000 euros immediately."
+  },
+  "418": {
+    "d": "A clause in which a party promises not to offer, pay or accept bribes or kickbacks in connection with the contract, allowing termination and liability for breach.",
+    "e": "A Berlin construction group's anti-bribery clause lets a Uganda client terminate the 3 million-euro road contract when a manager is caught offering a 20,000-euro payment to a licensing official."
+  },
+  "419": {
+    "d": "A clause that manages exchange-rate risk by fixing the payment currency, sharing losses from currency swings, or adjusting the price when rates move beyond a threshold.",
+    "e": "A Zurich machine-tool buyer owes a Shenzhen supplier in dollars, so its currency clause shares any loss beyond 5 percent either way between the two companies."
+  },
+  "420": {
+    "d": "The clauses setting how much is due, when and by which method it must be paid, and what interest or suspension applies if the buyer pays late.",
+    "e": "A Krakow furniture maker's invoices carry payment terms of 30 days net, with 1.5 percent monthly interest on late sums, so a 12,000-zloty bill unpaid 60 days attracts a charge."
+  },
+  "421": {
+    "d": "A bank's written undertaking, often used in international trade, to pay the seller a stated sum once it presents documents that strictly match the credit's terms.",
+    "e": "An Alexandria cotton exporter ships 80 tonnes to a Bangladeshi buyer only after its bank confirms a letter of credit payable when clean shipping documents arrive."
+  },
+  "422": {
+    "d": "A written, unconditional order signed by one person requiring another to pay a fixed sum on demand or on a set date, used to finance trade.",
+    "e": "A Nairobi exporter draws a bill of exchange on its London buyer for 45,000 pounds payable 90 days after sight, and its bank discounts the bill for cash now."
+  },
+  "423": {
+    "d": "A clause requiring the parties to comply with export, re-export and dual-use technology controls, often letting the supplier suspend deliveries or terminate if an authorisation is refused.",
+    "e": "Before shipping 10 high-precision optical sensors to a research institute in Pune, a Munich supplier checks its export control clause and waits 6 weeks for a government licence."
+  },
+  "424": {
+    "d": "The operational discipline of storing signed contracts, tracking duties and renewal dates, measuring performance and guarding against counterparty, compliance and financial risk after signature.",
+    "e": "After signing a 5-year facilities deal covering 18 sites, Amara's team logs every deadline and review date in one place so nothing lapses on renewal day."
+  },
+  "425": {
+    "d": "Software, or a documented process, that stores contracts, automates approvals, alerts staff to deadlines and gives a searchable record of obligations and key dates.",
+    "e": "A public hospital in Uppsala loads 2,600 supplier agreements into a contract management system that emails budget owners 60 days before each agreement auto-renews."
+  },
+  "426": {
+    "d": "A central log, often a database or spreadsheet, listing every active contract with its parties, value, start and end dates, owner and renewal or notice deadlines.",
+    "e": "The contract register at a Nairobi logistics firm shows 312 active contracts, flags that a fuel supply deal worth 4.8 million shillings expires on 31 May and names its owner."
+  },
+  "427": {
+    "d": "The ongoing practice of identifying what each contract requires, assigning responsible people and deadlines, and checking that duties such as reporting, insurance and payment are actually met.",
+    "e": "A Madrid cleaning company's obligation management log records that it must submit insurance certificates to each of its 14 office clients every January, and assigns one manager per client."
+  },
+  "428": {
+    "d": "The practice of recording when contracts renew automatically and how much notice must be given to cancel, so the business can decide before the deadline passes.",
+    "e": "Renewal tracking alerts a Helsinki design studio 90 days before its 22,000-euro software subscription auto-renews, giving it time to cancel or negotiate a better price."
+  },
+  "429": {
+    "d": "The use of contract data and software tools to spot patterns, such as common risk clauses, supplier spend, negotiation delays or missed deadlines, supporting better commercial decisions.",
+    "e": "Contract analytics shows a Bucharest logistics group that its average number of days to negotiate freight contracts rose from 18 to 34 last year, so it revises its templates."
+  },
+  "430": {
+    "d": "A structured review of a proposed or existing contract to identify legal, financial and operational risks, rate how likely and serious they are, and plan how to reduce them.",
+    "e": "Farah scores 17 risks before a Kuala Lumpur outsourcing deal is signed, ranking unlimited liability and missing exit rights as the two most serious."
+  },
+  "431": {
+    "d": "The risk that the other contracting party cannot pay what it owes or perform its side, measured by credit checks, financial statements, guarantees and payment history.",
+    "e": "Before selling 200,000 euros of goods on 90-day credit to a new customer in Sharjah, a Bremen supplier orders a credit report and discovers two unpaid court judgments."
+  },
+  "432": {
+    "d": "The continuing process of checking that a business and its contracts keep to laws, regulations and agreed standards, such as anti-bribery, data protection and environmental rules.",
+    "e": "A Calgary oil-services firm reviews 45 supplier audits a year for anti-bribery certificates and flags three vendors that failed to renew their compliance training on time."
+  },
+  "433": {
+    "d": "The rules and schedules setting how long contracts, invoices and correspondence must be kept, where, in what format, and when they may safely be destroyed.",
+    "e": "A Dublin credit union's records retention policy keeps signed loan contracts and identity checks for 7 years after repayment, then securely shreds the paper files."
+  },
+  "434": {
+    "d": "A service that lets parties sign contracts electronically, recording who signed, when and from where, and producing an audit trail that supports legal validity.",
+    "e": "A 35-person recruitment agency in Austin sends 600 offer letters a year through an e-signature platform, and each candidate signs from a phone with a timestamped audit trail."
+  },
+  "435": {
+    "d": "The practice of using standard approved contract drafts with blanks and optional clauses, so routine agreements can be produced quickly, consistently and with fewer legal errors.",
+    "e": "Using contract templating, a Lisbon marketing agency generates 120 client agreements a year from three approved models, with lawyers reviewing only the non-standard clauses."
+  },
+  "436": {
+    "d": "An internal guide telling negotiators the company's preferred positions on each common clause, acceptable fallbacks, red lines and who must approve departures.",
+    "e": "When a client's buyer demands uncapped liability, a São Paulo software company's legal team consults its contract playbook and counters with a cap of 12 months' fees."
+  }
+}
